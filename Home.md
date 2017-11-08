@@ -1,2 +1,3 @@
 Welcome to the FitnessHabits wiki!
-[[Convention de l'interface utilisateur|UIconvention]
+
+[[Convention de l'interface utilisateur|UI convention]
