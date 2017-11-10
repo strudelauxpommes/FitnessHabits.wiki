@@ -1,3 +1,4 @@
 Welcome to the FitnessHabits wiki!
 
 [[Convention de l'interface utilisateur|UI Convention]]
+[[API des données|API des données]]
