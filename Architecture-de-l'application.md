@@ -41,8 +41,12 @@ Le [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmo
 
 Le Repository est une classe suggérée dans le [guide d'Architecture Component](https://developer.android.com/topic/libraries/architecture/guide.html). Il s'agit d'une abstraction de la couche de donnée où son rôle est de s'occuper de fournir et de sauvegarder les données et ce peu importe la source des données. On le fournit au `ViewModel` et il reçoit les mises-à-jour fournit par les `ViewModel`. Normalement, on fournit un Repository par modèle/entité mais on peut également groupé plusieurs modèles dans le même Repository si cela a du sens.
 
-### Séparation des préocupations
+### Séparation des préocupations (Separation of Concern)
 
 #### Composants graphiques
 
 Les équipes ayant des composant visuels à réaliser auront la responsabilité de fournir les vues et `ViewModel`s associés. Il devront donc pouvoir prendre un ou des `Repository` et les transformer en données utiles pour leur vues ainsi que de mettre à jour les données basé sur les actions de l'utilisateur.
+
+#### Couche de données
+
+L'équipe en charge de la couche de données sera responsable de fournir les `Repository`. Cela dit, ils devront également préparer le nécessaire pour pouvoir les fournir tel que créer les modèles/entités, les Dao et la base de données.
