@@ -20,7 +20,7 @@ https://developer.android.com/topic/libraries/architecture/index.html
 
 Le principe de l'architecture est simple: simplifier la persistance tout en évitant les problèmes fréquents. Il existe 3 librairies principales à cette architecture: Room Persistance, ViewModel and LiveData.
 
-La branche (architecture-components)[https://github.com/strudelauxpommes/FitnessHabits/tree/architecture-component-demo] contient un projet d'exemple d'utilisation des librairies.
+La branche [architecture-components](https://github.com/strudelauxpommes/FitnessHabits/tree/architecture-component-demo) contient un projet d'exemple d'utilisation des librairies.
 
 ### Composants principaux
 
