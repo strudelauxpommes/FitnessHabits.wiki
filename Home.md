@@ -5,3 +5,5 @@ Welcome to the FitnessHabits wiki!
 [[API des données|API des données]]
 
 [[Architecture de l'application]]
+
+[[Préférences utilisateur: Qui gère quoi.]]
