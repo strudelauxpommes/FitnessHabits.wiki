@@ -8,7 +8,7 @@ Après la rencontre entre Sylvie Trudel et l'équipe Muffins le 14 novembre, voi
 
 * Le nom de l'utilisateur (30 char)
 * la taille de l'utilisateur
-* Sa date de naissance
+* Sa date de naissance (AAAA-MM-JJ: les 3 champs pourraient être distincts à la saisie bien que le PO ait une préférence pour un seul champ ex. aaaammjj à la saisie mais AAAA-MM-JJ à l'affichage)
 * Son sexe (H, F, autre)
 
 ### Section préférences de l'application
