@@ -22,6 +22,7 @@ Après la rencontre entre Sylvie Trudel et l'équipe Muffins le 14 novembre, voi
 * le coefficient multiplicateur pour l'incrément/décrément des portions pour: les boissons non-alcoolisées (0,5 ou 1)
 * le coefficient multiplicateur pour l'incrément/décrément des portions pour: les aliments (0,5 ou 1)
 * la gestion (ajout, modif, suppression) de la liste des repas durant la journée (ex: déjeuner, snack du matin, dîner, etc...)
+* l'heure à laquelle l'application passe automatiquement à la journée suivante
 
 
 ## Préférences qui doivent être gérées dans les pages détaillées des autres modules:
