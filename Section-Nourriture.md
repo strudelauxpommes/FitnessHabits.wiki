@@ -1,5 +1,5 @@
 ## Par défaut
-### Cinq Catégories d'aliment 
+### Cinq Catégories d'aliments 
 1. Protéines [viande](https://www.flaticon.com/free-icon/meat_135680#term=meat&page=1&position=3)
 2. Glucides [pain](https://www.flaticon.com/free-icon/baguette_135596#term=bread&page=1&position=3)
 3. Gras [beurre](https://www.flaticon.com/free-icon/protein_266638#term=butter&page=1&position=7)
