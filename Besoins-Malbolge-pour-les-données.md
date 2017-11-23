@@ -9,6 +9,7 @@
 ### Paramètres
 * unité de mesure
 * incrément
+* nombre maximum de favoris
 
 ## Cas d'utilisation
 ### (Read) Affichage de la page sommaire (pour une journée donnée, ordonnée en ordre alphabétique)
