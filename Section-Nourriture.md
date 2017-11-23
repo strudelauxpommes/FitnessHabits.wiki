@@ -8,7 +8,7 @@
 
 source: https://www.flaticon.com/
 
-ps: attention! Les icônes sont gratuite mais faut créditer l'auteur
+ps: attention! Les icônes sont gratuites mais faut créditer l'auteur
 
 
 
