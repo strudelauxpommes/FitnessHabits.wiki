@@ -15,7 +15,7 @@
 ### (Read) Affichage de la page sommaire (pour une journée donnée, ordonnée en ordre alphabétique)
 * **Besoin pour début itération 2**
 * Tous les alcool favoris (nom, quantité pour une portion, quantité consommée)
-* Quantité d'alcool bu dans la journée
+* Quantité d'alcool bu dans la journée (favoris et non favoris)
 * Quantité total d'alcool consomée durant les 7 derniers jours (tout alcool, le 7 jours étant le jour en cours)
 * Unité de mesure
 * Incrément
