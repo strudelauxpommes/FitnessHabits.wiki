@@ -46,3 +46,29 @@ private void subscribeUiLoans() {
 ```
 
 La liste est observée et les changements mettent a jour l'interface utilisateur.
+
+# Exemple des API d'un repository
+
+`class AlcoolRepository`
+
+```java
+// Retourne une liste de données d'alcool, contenant id, nom de l'alcool, favori?, taille portion (ml), qté pour la date donnée
+public LiveData<List<AlcoolData>> getAlcoolForDay(Date);
+
+// Retourne une liste des catégories et les propriétés de celle-ci soit, contenant id, nom de l'alcool, favori?, taille portion (ml)
+public LiveData<List<AlcoolCategory>> getAlcoolCategories();
+
+public LiveData<Integer> getTotalJournee(Date);
+
+public LiveData<Integer> getTotalTimeSpan(Date antérieure, Date Courrante);
+
+// Insert or replace an existing alcool category, les propriétés doivent être définies :
+// contenant id, nom de l'alcool, favori?, taille portion (ml)
+// Id à 0 entrainera l'ajout d'une nouvelle entrée
+public void saveCategorie(AlcoolCategory category);
+
+// Insère ou modifie une entrée pour l'alcool doivent être défini:
+// date, idCatégorie, montant (ml)
+// Modifie une entrée existante si date et idcatégorie ont déja été saisis pour une journée
+public void saveEntry(AlcoolEntry entry);
+```
