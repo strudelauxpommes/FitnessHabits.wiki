@@ -1,31 +1,31 @@
+## Astigmates
+- Sommeil
+
 ## Barbus
 - Page d'accueil
+
+## Lamas
+- Nourriture
+
+## Nomophobia
+- Alcool
+
+## Océan
+- Changement de date
+
+## SegFault
+- Poids et glycémie
+
+## Spaghetti
+- Paramètres
+
+## Team A1
+- Activités physiques
+
+## Team FS
+- Breuvages
 
 ## Trentenaires
 - Export
 - Import
 - Supression de données
-
-## Océan
-- Changement de date
-
-## Team FS
-- Breuvages
-
-## Lamas
-- Nourriture
-
-## Astigmates
-- Sommeil
-
-## Nomophobia
-- Alcool
-
-## Team A1
-- Activités physiques
-
-## Spaghetti
-- Paramètres
-
-## SegFault
-- Poids et glycémie
