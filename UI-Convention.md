@@ -4,14 +4,15 @@
 
 ### Taille des éléments graphiques:
 - Les élément graphiques devraient avoir une hauteur de **24dp** ([Density Independant Pixel](https://developer.android.com/guide/practices/screens_support.html))
-  - Exemple:
-```
-<Button
-    android:id="@+id/b3"
-    android:layout_width="match_parent"
-    android:layout_height="24dp"
-    android:padding="0dp"
-    android:layout_margin="0dp"
-    android:text="Bla bla bla 3"
-    />
-```
+
+### Couleurs retenues pour chacune des sous-fonctionnalités
+- Page d'accueil: bleu #4d79ff
+- Paramètres et Changement de date: bleu-gris #b4ccdb
+- Import/Export/Suppression des données: gris #b3b3b3
+- Nourriture: vert #339933
+- Breuvages: bleu #99b3ff
+- Alcool: couleur "bière" #ffb31a
+- Activités physiques: turquoise #33cccc
+- Sommeil: bleu-nuit #0040ff
+- Poids: mauve-violet #8533ff
+- Glycémie: prune #ac3973
