@@ -26,7 +26,7 @@ Choix possibles: Homme, Femme, Autre
 à enregistrer dans la base de données (Requis)
 
 
-## Unité de mesure du poids
+### Unité de mesure du poids
 à aller chercher dans la base de données de l’application OU entrée par l’utilisateur, kg par défaut
 texte (String)
 Choix possibles: lbs, kg
