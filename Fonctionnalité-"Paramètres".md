@@ -39,4 +39,4 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 - Zéro à une fois par semaine
 #### Divers :
 - Aucun
-### Liste des cas de tests
+#### Liste des cas de tests
