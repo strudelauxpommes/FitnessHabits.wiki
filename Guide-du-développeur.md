@@ -1,4 +1,4 @@
-Pour plus de détails, voir [ionic/README](ionci/README)
+Pour plus de détails, voir [ionic/README](ionic/README)
 
 ## Dépendances
 - [Ionic](https://ionicframework.com/docs/installation/cli/)
