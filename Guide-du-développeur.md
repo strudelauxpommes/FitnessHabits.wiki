@@ -60,6 +60,9 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
 - [Android Studio]
 - [Capacitor]
 - [configurations de Capacitor]
+- Comment ajouter un [nouvel appareil virtuel] dans [Android Studio]
+- Article [watcher limit]
+- Article [Don’t Use `sudo` with `npm`]
 
 [Ionic]: https://ionicframework.com/docs/installation/cli/
 [Android Studio]: https://developer.android.com/studio/install
