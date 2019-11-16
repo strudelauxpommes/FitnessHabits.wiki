@@ -23,7 +23,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Garanties en cas de succès : 
 - Le profil à été modifié.
 #### Cas nominal : 
-- L'utilisateur clique sur l'ongle **Profil**.
+- L'utilisateur clique sur l'onglet **Profil**.
 - L'utilisateur entre son nom d'utilisateur dans son profil.
 - L'utilisateur entre sa taille dans son profil.
 - L'utilisateur entre sa date de naissance dans son profil.
