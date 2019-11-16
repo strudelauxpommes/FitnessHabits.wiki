@@ -1,1 +1,1 @@
-Voir la section `dictionnaire de données` de la page [[Fonctionnalité "X"]]
+Voir la section [`dictionnaire de données`](https://github.com/strudelauxpommes/FitnessHabits/wiki/Fonctionnalit%C3%A9-%22X%22#dictionnaire-des-donn%C3%A9es) de la page [[Fonctionnalité "X"]]
