@@ -1,0 +1,1 @@
+Voir la section `dictionnaire de données` de la page [[Fonctionnalité "X"]]
