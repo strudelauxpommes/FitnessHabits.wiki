@@ -11,4 +11,36 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 
 ## Maquettes
 
+## Cas d'utilisations
+
+### Cas d'utilisation 1 : Gérer le profil
+#### Périmètre : 
+- La configuration des paramètres
+#### Niveau : 
+- But utilisateur
+#### Acteurs principaux :
+- L'utilisateur
+#### Parties prenantes et intérêts :
+- L'utilisateur souhaite gérer son profil.
+#### Préconditions :
+- L'utilisateur à déjà lancé l'application.
+#### Garanties en cas de succès : 
+- Le profil à été modifié.
+#### Cas nominal : 
+- L'utilisateur clique sur le bouton **Paramètres**.
+- L'utilisateur entre son nom d'utilisateur dans son profil.
+- L'utilisateur entre sa taille dans son profil.
+- L'utilisateur entre sa date de naissance dans son profil.
+- L'utilisateur selectionne son sexe dans son profil.
+- L'utilisateur sauvegarde ses changements.
+- L'utilisateur quitte la page de modification du profil.
+#### Extensions :
+#### Spécifications particulières :
+- Aucune
+#### Liste des variantes des données et des technologies :
+- Entrée: Clavier tactile
+#### Fréquence d'occurence :
+- Zéro à une fois par semaine
+#### Divers :
+- Aucun
 ## Liste des cas de tests
