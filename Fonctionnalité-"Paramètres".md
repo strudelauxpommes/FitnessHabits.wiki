@@ -56,7 +56,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 - Le profil à été modifié.
 #### Cas nominal : 
 - 1. L'utilisateur clique sur l'onglet **Paramètres**.
-- 2. L'utilisateur clique sur l'onglet **préférence**.
+- 2. L'utilisateur clique sur l'onglet **Préférences**.
 - 3. L'utilisateur choisi l'unité de mesure pour son poids corporel.
 - 4. L'utilisateur choisi l'unité de mesure pour sa taille.
 - 5. L'utilisateur choisi l'unité de mesure de ses breuvages.
@@ -90,7 +90,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 - Le profil à été modifié.
 #### Cas nominal : 
 - 1. L'utilisateur clique sur l'onglet **Paramètres**.
-- 2. L'utilisateur clique sur l'onglet **préférence**.
+- 2. L'utilisateur clique sur l'onglet **Préférences**.
 - 3. L'utilisateur ajoute sa liste de repas de la journée.
 - 4. L'utilisateur quitte la page de modification des préférences.
 #### Extensions :
@@ -120,7 +120,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 - Le profil à été modifié.
 #### Cas nominal : 
 - 1. L'utilisateur clique sur l'onglet **Paramètres**.
-- 2. L'utilisateur clique sur l'onglet **préférence**.
+- 2. L'utilisateur clique sur l'onglet **Préférences**.
 - 3. L'utilisateur choisi la langue de l'application.
 - 4. L'utilisateur choisi son format de date.
 - 5. L'utilisateur quitte la page de modification des préférences.
