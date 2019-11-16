@@ -13,13 +13,13 @@ Prenez garde de ne pas utiliser `sudo` lors d'une installation avec `npm` (ex.: 
 ---
 
 ## Installations
-- Installer [Ionic].
-- Installer toutes les dépendances du projet :
+- Installez [Ionic].
+- Installez toutes les dépendances du projet :
   ```sh  
   $ cd <ionic-project-directory>
   $ npm install
   ```
-- Compiler le projet avec `Ionic build`
+- Compilez le projet avec `Ionic build`
 
 ## Lancement
 - L'application peut être simulée avec [Android Studio]. Pour cela, il faudra configurer au préalable [Capacitor]. Dans le fichier `ionic/capacitor.config.json`, ajoutez la configuration suivante :
@@ -39,7 +39,7 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     $ npx cap update
     ```
 - Lancez la simulation avec `npx cap open android`. [Android Studio] se lancera et configurera automatiquement le projet android.
-- Créer un [nouvel appareil virtuel], puis lancez la simulation avec le bouton `play`.
+- Créez un [nouvel appareil virtuel], puis lancez la simulation avec le bouton `play`.
 - Le cas échéant, lancez un serveur statique avec votre application dans le navigateur :
     ```sh
     $ serve -s build
