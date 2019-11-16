@@ -27,7 +27,7 @@ Utilisateur de l'application.
 - 3a. Les dates sélectionnées ne sont pas valides.
     - 3a1. L'application affiche un message d'erreur spécifiant la ou les dates invalides et invite l'acteur principal à saisir de nouvelles dates.
 - 5a. L'exportation de données n'est pas complétées.
-    - 5a1. L'application affiche un message d'erreur à l'acteur principal.
+    - 5a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une exportation de données.
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
