@@ -54,7 +54,11 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ```
     ```sh
     $ ionic serve
+
     ```
+- Afin d'obtenir le fichier .apk, cliquer sur Build dans la barre du haut, Build Bundle(s)/APK(s) et ensuite Build APK(s). Un message d'avertissement apparaîtra ensuite à l'écran donnant le répertoire dans lequel se trouve le .apk.
+- Brancher votre téléphone à l'ordinateur et assurez-vous de le mettre en mode MTP (media transfert protocol), glissez le fichier .apk dans votre téléphone.
+- Une fois le fichier .apk dans le téléphone, installer le programme et lancez le.
 
 ## Tests
 - Pour lancer les tests unitaires :
