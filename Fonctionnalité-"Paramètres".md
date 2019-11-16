@@ -91,11 +91,11 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Cas nominal : 
 - 1. L'utilisateur clique sur l'onglet **Paramètres**.
 - 2. L'utilisateur clique sur l'onglet **Préférences**.
-- 3. L'utilisateur ajoute sa liste de repas de la journée.
+- 3. L'utilisateur ajoute un repas de la journée.
 - 4. L'utilisateur quitte la page de modification des préférences.
 #### Extensions :
-- 3.a L'utilisateur modifie sa liste de repas de la journée.
-- 3.b L'utilisateur supprime sa liste de repas de la journée.
+- 3.a L'utilisateur modifie un repas de la journée.
+- 3.b L'utilisateur supprime un repas de la journée.
 #### Spécifications particulières :
 - Aucune
 #### Liste des variantes des données et des technologies :
