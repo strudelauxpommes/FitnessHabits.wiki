@@ -21,13 +21,16 @@ Utilisateur de l'application.
 1. L'acteur principal clique sur la fonctionnalité **Exporter les données**.
 2. L'acteur principal clique sur l'option **Toutes les catégories**.
 3. L'acteur principal choisi les dates des données qu'il veut exporter.
-4. L'acteur principal clique sur le bouton **Exporter**.
-5. L'application affiche un message de confirmation à l'acteur principal.
+4. L'acteur principal choisi le format du fichier d'exportation (JSON).
+5. L'acteur principal clique sur le bouton **Exporter**.
+6. L'application affiche un message de confirmation à l'acteur principal.
 #### Extensions :
 - 3a. Les dates sélectionnées ne sont pas valides.
     - 3a1. L'application affiche un message d'erreur spécifiant la ou les dates invalides et invite l'acteur principal à saisir de nouvelles dates.
-- 5a. L'exportation de données n'est pas complétées.
-    - 5a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une exportation de données.
+- 4a. L'acteur souhaite exporter ses données dans le format CSV.
+    - 4a1. L'acteur recommence le processus d'exportation de données en sélectionnant CSV dans le format du fichier d'exportation.
+- 6a. L'exportation de données n'est pas complétées.
+    - 6a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une exportation de données.
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
