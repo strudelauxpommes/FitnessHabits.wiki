@@ -29,7 +29,11 @@ Utilisateur de l'application.
 6. L'acteur principal confirme l'importation des données.
 7. L'application confirme l'importation des données.
 #### Extensions :
-
+- 4a. Le fichier sélectionné n'est pas dans un format valide pour l'application.
+    - 4a1. Un message d'erreur est affiché à l'acteur principal et est invité à choisir un autre fichier.
+- 5a. L'application détecte des entrées invalides lors de l'analyse du fichier à importer.
+    - 5a1. L'application affiche un message à l'acteur principal lui indiquant que certaines données sont invalides et demande la confirmation de l'importation des données valides.
+- 7a. L'application 
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
