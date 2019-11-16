@@ -28,9 +28,9 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 - L'utilisateur entre sa taille dans son profil.
 - L'utilisateur entre sa date de naissance dans son profil.
 - L'utilisateur selectionne son sexe dans son profil.
-- L'utilisateur sauvegarde ses changements.
 - L'utilisateur quitte la page de modification du profil.
 #### Extensions :
+- Aucune
 #### Spécifications particulières :
 - Aucune
 #### Liste des variantes des données et des technologies :
@@ -39,4 +39,4 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 - Zéro à une fois par semaine
 #### Divers :
 - Aucun
-## Liste des cas de tests
+### Liste des cas de tests
