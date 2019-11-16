@@ -55,7 +55,7 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ENOSPC: System limit for number of file watchers reached, watch 'path/to/project'
     ```
 
-##Références
+## Références
 - [Ionic]
 - [Android Studio]
 - [Capacitor]
