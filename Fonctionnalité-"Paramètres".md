@@ -23,7 +23,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Garanties en cas de succès : 
 - Le profil à été modifié.
 #### Cas nominal : 
-- L'utilisateur clique sur le bouton **Paramètres**.
+- L'utilisateur clique sur l'ongle **Profil**.
 - L'utilisateur entre son nom d'utilisateur dans son profil.
 - L'utilisateur entre sa taille dans son profil.
 - L'utilisateur entre sa date de naissance dans son profil.
@@ -39,4 +39,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 - Une à deux fois.
 #### Divers :
 - Aucun
-#### Liste des cas de tests
+## Liste des cas de tests
+- Tester l'interface utilisateur (la navigation, les boutons,les onglets, etc)
+- Tester que les informations sont enregistrées automatiquement.
+- Tester la liste des repas (ajouter un repas, modifier un repas, supprimer un repas)
