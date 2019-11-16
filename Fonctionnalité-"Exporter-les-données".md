@@ -41,8 +41,8 @@ Aucun.
 ## Maquettes
 
 ## Liste des cas de tests
-- Tester le cas d'utilisation (cas nominal et extensions) d'export d'un fichier.
-- Tester l'export d'un fichier, mais que l'application n'ait pas de données.
+- Tester le cas d'utilisation (cas nominal et extensions) d'exportation d'un fichier.
+- Tester l'exportation d'un fichier, mais que l'application n'ait pas de données.
     - S'assurer que le module d'exportation gère le fait qu'il n'y ait pas de données dans l'application.
-- Tester l'export d'un fichier, mais interrompre l'exportation(batterie morte, fermer l'application).
-    - S'assurer lors de l'exportation que les données soient persistées malgré une interruption matérielle ou interruption humaine.
+- Tester l'exportation d'un fichier, mais interrompre l'exportation(batterie morte, fermer l'application).
+    - S'assurer lors de l'exportation que les données soient persistées malgré une interruption matérielle ou humaine.
