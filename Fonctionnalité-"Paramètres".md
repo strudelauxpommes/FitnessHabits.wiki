@@ -23,13 +23,13 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Garanties en cas de succès : 
 - Le profil à été modifié.
 #### Cas nominal : 
-- L'utilisateur clique sur l'onglet **Paramètres**.
-- L'utilisateur clique sur l'onglet **Profil**.
-- L'utilisateur entre son nom d'utilisateur dans son profil.
-- L'utilisateur entre sa taille dans son profil.
-- L'utilisateur entre sa date de naissance dans son profil.
-- L'utilisateur selectionne son sexe dans son profil.
-- L'utilisateur quitte la page de modification du profil.
+- 1. L'utilisateur clique sur l'onglet **Paramètres**.
+- 2. L'utilisateur clique sur l'onglet **Profil**.
+- 3. L'utilisateur entre son nom d'utilisateur dans son profil.
+- 4. L'utilisateur entre sa taille dans son profil.
+- 5. L'utilisateur entre sa date de naissance dans son profil.
+- 6. L'utilisateur selectionne son sexe dans son profil.
+- 7. L'utilisateur quitte la page de modification du profil.
 #### Extensions :
 - Aucune
 #### Spécifications particulières :
@@ -55,15 +55,15 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Garanties en cas de succès : 
 - Le profil à été modifié.
 #### Cas nominal : 
-- L'utilisateur clique sur l'onglet **Paramètres**.
-- L'utilisateur clique sur l'onglet **Profil**.
-- L'utilisateur choisi l'unité de mesure pour son poids corporel.
-- L'utilisateur choisi l'unité de mesure pour sa taille.
-- L'utilisateur choisi l'unité de mesure de ses breuvages.
-- L'utilisateur choisi l'unité de mesure de ses breuvages d'une journée.
-- L'utilisateur choisi l'unité de mesure de son alcool.
-- L'utilisateur choisi l'unité de mesure pour sa taille.
-- L'utilisateur quitte la page de modification du profil.
+- 1. L'utilisateur clique sur l'onglet **Paramètres**.
+- 2. L'utilisateur clique sur l'onglet **préférence**.
+- 3. L'utilisateur choisi l'unité de mesure pour son poids corporel.
+- 4. L'utilisateur choisi l'unité de mesure pour sa taille.
+- 5. L'utilisateur choisi l'unité de mesure de ses breuvages.
+- 6. L'utilisateur choisi l'unité de mesure de ses breuvages d'une journée.
+- 7. L'utilisateur choisi l'unité de mesure de son alcool.
+- 8. L'utilisateur choisi l'unité de mesure pour sa taille.
+- 9. L'utilisateur quitte la page de modification des préférence.
 #### Extensions :
 - Aucune
 #### Spécifications particulières :
@@ -89,12 +89,13 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Garanties en cas de succès : 
 - Le profil à été modifié.
 #### Cas nominal : 
-- L'utilisateur clique sur l'onglet **Paramètres**.
-- L'utilisateur clique sur l'onglet **Profil**.
-- L'utilisateur choisi sa liste de repas de la journée.
-- L'utilisateur quitte la page de modification du profil.
+- 1. L'utilisateur clique sur l'onglet **Paramètres**.
+- 2. L'utilisateur clique sur l'onglet **préférence**.
+- 3. L'utilisateur ajoute sa liste de repas de la journée.
+- 4. L'utilisateur quitte la page de modification des préférences.
 #### Extensions :
-- Aucune
+- 3.a L'utilisateur modifie sa liste de repas de la journée.
+- 3.b L'utilisateur supprime sa liste de repas de la journée.
 #### Spécifications particulières :
 - Aucune
 #### Liste des variantes des données et des technologies :
@@ -118,11 +119,11 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Garanties en cas de succès : 
 - Le profil à été modifié.
 #### Cas nominal : 
-- L'utilisateur clique sur l'onglet **Paramètres**.
-- L'utilisateur clique sur l'onglet **Profil**.
-- L'utilisateur choisi la langue de l'application.
-- L'utilisateur choisi son format de date.
-- L'utilisateur quitte la page de modification du profil.
+- 1. L'utilisateur clique sur l'onglet **Paramètres**.
+- 2. L'utilisateur clique sur l'onglet **préférence**.
+- 3. L'utilisateur choisi la langue de l'application.
+- 4. L'utilisateur choisi son format de date.
+- 5. L'utilisateur quitte la page de modification des préférences.
 #### Extensions :
 - Aucune
 #### Spécifications particulières :
