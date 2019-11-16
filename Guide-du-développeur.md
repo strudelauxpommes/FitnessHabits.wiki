@@ -1,4 +1,4 @@
-Pour plus de détails, voir [ionic/README](ionic/README)
+Pour plus de détails, voir [ionic/README](https://github.com/strudelauxpommes/FitnessHabits/blob/master/ionic/README.md)
 
 ## Dépendances
 - [Ionic](https://ionicframework.com/docs/installation/cli/)
