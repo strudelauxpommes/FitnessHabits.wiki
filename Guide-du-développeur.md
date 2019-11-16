@@ -1,7 +1,6 @@
 Pour plus de détails, voir [ionic/README](https://github.com/strudelauxpommes/FitnessHabits/blob/master/ionic/README.md)
 
 ## Dépendances
-- [Java JDK]
 - [Ionic]
 - [Android Studio]
 - [Capacitor]
