@@ -1,6 +1,7 @@
 Pour plus de détails, voir [ionic/README](https://github.com/strudelauxpommes/FitnessHabits/blob/master/ionic/README.md)
 
 ## Dépendances
+- [Java JDK]
 - [Ionic]
 - [Android Studio]
 - [Capacitor]
@@ -97,6 +98,7 @@ Liens pour visualiser nos deux pages:
 - [Json schema Homepage]
 - A comprehensive online book: [JSON online book] + [JSON schema online tool]
 
+[Java JDK]: https://www.oracle.com/technetwork/java/javase/downloads/index.html
 [Ionic]: https://ionicframework.com/docs/installation/cli/
 [Android Studio]: https://developer.android.com/studio/install
 [Capacitor]: https://capacitor.ionicframework.com/docs/getting-started/with-ionic
