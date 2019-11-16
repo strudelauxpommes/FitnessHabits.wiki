@@ -4,6 +4,8 @@
 
 [[Fonctionnalité "Supprimer les données"]]
 
+[[Fonctionnalité "Paramètres"]]
+
 (Suivre le même gabarit svp !)
 
 [[Fonctionnalité "X"]]
