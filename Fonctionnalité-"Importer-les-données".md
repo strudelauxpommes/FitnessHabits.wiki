@@ -38,10 +38,9 @@ Utilisateur de l'application.
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
-- Entrée : Clavier tactile d'un téléphone intelligent.
-- Sortie : Fichier dans le format demandé.
+- Entrée : Accès au système de fichiers du téléphone intelligent par l'application.
 #### Fréquence d'occurence : 
-Zéro à quelques fois par semaine
+1 à 2 fois par année.
 #### Divers :  
 Aucun.
 ## Maquettes
