@@ -45,4 +45,8 @@ Aucun.
 ## Maquettes
 
 ## Liste des cas de tests
-
+- Tester le cas d'utilisation (cas nominal et extensions) de suppression des données.
+- Tester la suppression des données, mais que l'application n'ait pas de données.
+    - S'assurer que le module de suppression gère le fait qu'il n'y ait pas de données dans l'application.
+- Tester la suppression des données, mais interrompre l'exportation(batterie morte, fermer l'application).
+    - **TODO**
