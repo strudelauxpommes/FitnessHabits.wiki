@@ -1,5 +1,13 @@
 ## Astigmates
-- Sommeil
+Sommeil
+
+| Nom | Responsabilité |
+| --- | --- |
+| Alexandre Prud’Homme | développeur | 
+| David Maignan | développeur & QA |
+| Amadou Diabate | développeur | 
+| Philippe Bergeron | développeur & gestion de configuration | 
+| Philippe Blanchette | coordonnateur | 
 
 ## Barbus
 - Page d'accueil
