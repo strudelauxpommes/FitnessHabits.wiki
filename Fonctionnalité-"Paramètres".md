@@ -1,0 +1,12 @@
+## Outils et librairies retenues
+
+## Exigences et besoins
+
+## Dictionnaire des données 
+Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Sch%C3%A9ma-g%C3%A9n%C3%A9ral-et-param%C3%A8tres-utilisateur#1---param%C3%A8tres) dans le [[Dictionnaire de données]]
+
+## Cas d'utilisations
+
+## Maquettes
+
+## Liste des cas de tests
