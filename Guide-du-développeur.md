@@ -19,6 +19,13 @@ Prenez garde de ne pas utiliser `sudo` lors d'une installation avec `npm` (ex.: 
   $ cd <ionic-project-directory>
   $ npm install
   ```
+
+- Pour ajouter de nouvelles dépendances: 
+  ``` 
+  $ npm i --save moment
+  $ npm i --save-dev jest
+  ```
+Plus d'infos: [npm install]
 - Compilez le projet avec `Ionic build`
 
 ## Lancement
@@ -44,6 +51,9 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ```sh
     $ serve -s build
     ```
+    ```sh
+    $ ionic serve
+    ```
 
 ## Tests
 - Pour lancer les tests unitaires :
@@ -54,6 +64,27 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ```
     ENOSPC: System limit for number of file watchers reached, watch 'path/to/project'
     ```
+- Pour générer un couverture de tests:
+    ```sh
+    $ npm test -- --coverage
+    ```
+> Un rapport sera généré dans le répertoire: coverage/lcov-report/index.html
+
+## Sommeil
+
+Liens pour visualiser nos deux pages:
+
+| url | Description |
+| ------------- | ------------- |
+|/sleep-summary | page de saisie des données |
+| /sleep-detail | page pour afficher la liste des sommeils pour une journée |
+
+#### Librairies & Dépendances
+- [Moment] : librairie pour gérer, manipuler, valider et afficher les dates et heures en Javascript
+- [Jest]: librairie que nous utilisons pour écrire nos tests unitaires et ui.
+- [Collection.js]: librairie offrant une grande variété de structures de données. 
+- [Ajv] : librairie pour valider nos différents JSON object
+
 
 ## Références
 - [Ionic]
@@ -63,6 +94,8 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
 - Comment ajouter un [nouvel appareil virtuel] dans [Android Studio]
 - Article [watcher limit]
 - Article [Don’t Use `sudo` with `npm`]
+- [Json schema Homepage]
+- A comprehensive online book: [JSON online book] + [JSON schema online tool]
 
 [Ionic]: https://ionicframework.com/docs/installation/cli/
 [Android Studio]: https://developer.android.com/studio/install
@@ -71,3 +104,11 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
 [nouvel appareil virtuel]: https://developer.android.com/studio/run/managing-avds
 [watcher limit]: https://github.com/gatsbyjs/gatsby/issues/11406#issuecomment-458769756
 [Don’t Use `sudo` with `npm`]: https://medium.com/@ExplosionPills/dont-use-sudo-with-npm-still-66e609f5f92
+[Moment]: https://momentjs.com/docs/
+[Jest]: https://jestjs.io/docs/en/getting-started
+[collection.js]: https://www.collectionsjs.com
+[npm install]: https://docs.npmjs.com/cli/install
+[Ajv]: https://www.npmjs.com/package/ajv
+[JSON schema Homepage]: https://json-schema.org
+[JSON online book]: https://json-schema.org/understanding-json-schema/index.html
+[JSON schema online tool]: https://www.jsonschemavalidator.net
