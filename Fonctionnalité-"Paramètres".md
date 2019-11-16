@@ -11,7 +11,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 
 ### Cas d'utilisation 1 : Gérer le profil
 #### Périmètre : 
-- La configuration des paramètres
+- La configuration des paramètres, section profil.
 #### Niveau : 
 - But utilisateur
 #### Acteurs principaux :
@@ -36,7 +36,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Liste des variantes des données et des technologies :
 - Entrée: Clavier tactile
 #### Fréquence d'occurence :
-- Zéro à une fois par semaine
+- Une à deux fois.
 #### Divers :
 - Aucun
 #### Liste des cas de tests
