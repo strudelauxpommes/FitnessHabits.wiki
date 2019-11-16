@@ -7,3 +7,5 @@ Welcome to the FitnessHabits wiki!
 [[Préférences utilisateur: Qui gère quoi.]]
 
 [[Normes et style de programmation]]
+
+[[Fonctionnalités de l'application]]
