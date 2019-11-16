@@ -17,30 +17,29 @@ Utilisateur de l'application.
 #### Parties prenantes et intérêts : 
 - Utilisateur de l'application : L'utilisateur souhaite supprimer ses données personnelles.
 #### Préconditions : 
-- 
+- L'application doit contenir des données.
 #### Garanties en cas de succès : 
-- Les données de l'utilisateur sont importées dans l'application.
+- Les données de l'utilisateur sont supprimées de l'application.
 #### Cas nominal : 
-1. L'acteur principal clique sur la fonctionnalité **Importer les données**.
-2. L'acteur principal clique sur **Choisir la source d'importation**.
-3. L'acteur principal navigue à travers le système de fichier de son téléphone pour sélectionner le fichier qu'il désire importer.
-4. L'Application affiche un message et détecte le format de fichier sélectionné.
-5. L'application affiche un message en décrivant le nombre d'entrées trouvées.
-6. L'acteur principal confirme l'importation des données.
-7. L'application confirme l'importation des données.
+1. L'acteur principal clique sur la fonctionnalité **Supprimer les données**.
+2. L'acteur principal choisi la date sur l'option **Supprimer les données jusqu’à **.
+3. L'acteur principal clique sur le bouton **Supprimer**.
+4. L'application affiche un message de confirmation des données.
+5. L'acteur principal confirme qu'il souhaite supprimer ses données.
+6. L'application affiche un message de confirmation que les données entre la date entrée et la date du jour ont été supprimées.
+
 #### Extensions :
-- 4a. Le fichier sélectionné n'est pas dans un format valide pour l'application.
-    - 4a1. Un message d'erreur est affiché à l'acteur principal et est invité à choisir un autre fichier.
-- 5a. L'application détecte des entrées invalides lors de l'analyse du fichier à importer.
-    - 5a1. L'application affiche un message à l'acteur principal lui indiquant que certaines données sont invalides et demande la confirmation de l'importation des données valides.
-- 7a. L'importation de données n'est pas complétées.
-    - 7a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une importation de données.
+- 2a. L'acteur principal ne change pas la date par défaut qui est inscrite (3 mois avant la date du jour) et clique immédiatement sur le bouton **Supprimer**.
+- 2b. La date sélectionnée n'est pas valide.
+    -2b1. L'application affiche un message d'erreur spécifiant la date invalide et invite l'acteur principal à saisir une nouvelle date.
+- 6a. La suppression de données n'est pas complétées.
+    - 7a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une suppression de données.
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
-- Entrée : Accès au système de fichiers du téléphone intelligent par l'application.
+- Entrée : Clavier tactile d'un téléphone intelligent.
 #### Fréquence d'occurence : 
-1 à 2 fois par année.
+Zéro a quelques fois durant l'utilisation de l'application.
 #### Divers :  
 Aucun.
 ## Maquettes
