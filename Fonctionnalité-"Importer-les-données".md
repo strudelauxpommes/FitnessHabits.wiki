@@ -33,7 +33,8 @@ Utilisateur de l'application.
     - 4a1. Un message d'erreur est affiché à l'acteur principal et est invité à choisir un autre fichier.
 - 5a. L'application détecte des entrées invalides lors de l'analyse du fichier à importer.
     - 5a1. L'application affiche un message à l'acteur principal lui indiquant que certaines données sont invalides et demande la confirmation de l'importation des données valides.
-- 7a. L'application 
+- 7a. L'importation de données n'est pas complétées.
+    - 7a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une importation de données.
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
