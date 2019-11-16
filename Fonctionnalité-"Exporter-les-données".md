@@ -25,7 +25,7 @@ Utilisateur de l'application.
 5. L'application affiche un message de confirmation à l'acteur principal.
 #### Extensions :
 - 3a. Les dates sélectionnées ne sont pas valides.
-    - 3a1. L'application affiche un message d'erreur spécifiant la ou les dates invalides.
+    - 3a1. L'application affiche un message d'erreur spécifiant la ou les dates invalides et invite l'acteur principal à saisir de nouvelles dates.
 - 5a. L'exportation de données n'est pas complétées.
     - 5a1. L'application affiche un message d'erreur à l'acteur principal.
 #### Spécifications particulières :
@@ -41,7 +41,7 @@ Aucun.
 ## Maquettes
 
 ## Liste des cas de tests
-- Tester le use case (cas nominal et extensions) d'export d'un fichier.
+- Tester le cas d'utilisation (cas nominal et extensions) d'export d'un fichier.
 - Tester l'export d'un fichier, mais que l'application n'ait pas de données.
     - S'assurer que le module d'exportation gère le fait qu'il n'y ait pas de données dans l'application.
 - Tester l'export d'un fichier, mais interrompre l'exportation(batterie morte, fermer l'application).
