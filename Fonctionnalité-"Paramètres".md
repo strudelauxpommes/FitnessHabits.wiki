@@ -135,6 +135,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Divers :
 - Aucun
 
+## Maquettes
 
 ## Liste des cas de tests
 - Tester l'interface utilisateur (la navigation, les boutons,les onglets, etc)
