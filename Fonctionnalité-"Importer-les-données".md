@@ -24,7 +24,10 @@ Utilisateur de l'application.
 1. L'acteur principal clique sur la fonctionnalité **Importer les données**.
 2. L'acteur principal clique sur **Choisir la source d'importation**.
 3. L'acteur principal navigue à travers le système de fichier de son téléphone pour sélectionner le fichier qu'il désire importer.
-4. 
+4. L'Application affiche un message et détecte le format de fichier sélectionné.
+5. L'application affiche un message en décrivant le nombre d'entrées trouvées.
+6. L'acteur principal confirme l'importation des données.
+7. L'application confirme l'importation des données.
 #### Extensions :
 
 #### Spécifications particulières :
