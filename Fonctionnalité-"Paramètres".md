@@ -9,10 +9,6 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 
 ## Cas d'utilisations
 
-## Maquettes
-
-## Cas d'utilisations
-
 ### Cas d'utilisation 1 : Gérer le profil
 #### Périmètre : 
 - La configuration des paramètres
