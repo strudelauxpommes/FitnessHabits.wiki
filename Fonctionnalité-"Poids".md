@@ -33,6 +33,11 @@ Voir la section [Unité de mesure du poids](https://github.com/strudelauxpommes/
 
 #### Extensions :
 
+-Aucune
+
 ## Maquettes
 
 ## Liste des cas de tests
+- Tester le cas d'utilisation nominal 
+- Tester le calcul de l'IMC
+- Tester l'ajout du poids à la couche des données
