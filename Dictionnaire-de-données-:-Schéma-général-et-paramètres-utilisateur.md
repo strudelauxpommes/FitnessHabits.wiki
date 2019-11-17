@@ -7,7 +7,7 @@ La couche d'accès aux données (DAL) expose une interface simple entre l'applic
 
 ### Valeurs
 
-Les valeurs acceptent toutes les valeurs de  [json](https://json.org/) à l'exclusion des objets.
+Les valeurs acceptent toutes les valeurs de  [JSON](https://json.org/) à l'exclusion des objets.
 
 ### Clés
 
@@ -48,41 +48,45 @@ TODO
 * Format texte (String)
 * 30 caractères maximum
 * 1 caractère minimum
+* **Clé** : ```profil/nom```
 
 ### Taille 
 * À aller chercher dans la base de données **OU** entrée par l’utilisateur (Requis)
 * Aller chercher dans la base de données de l’application l’unité de mesure choisie pour la taille (Requis)
 * Format texte (String)
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```profil/taille```
 
 ### Date de naissance
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur (Requis)
 * Aller chercher dans la base de données de l’application le format de date enregistré (Requis)
 * Format texte (String)
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```profil/dateNaissance```
 
 ### Sexe
 * À aller chercher dans la base de données de l’application **OU** entré par l’utilisateur (Requis)
 * Format texte (String)
 * Choix possibles: **Homme**, **Femme** ou **Autre**
 * À enregistrer dans la base de données (Requis)
-
+* **Clé** : ```profil/sexe```
 
 ### Unité de mesure du poids
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
 * kg par défaut
 * Format texte (String)
 * Choix possibles: **lbs** ou **kg**
-* Optionnel: L'utilisateur peut ajouter son pourcentage de gras ( en %)
+* Optionnel: L'utilisateur peut ajouter son pourcentage de gras (en %)
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/unitePoids```
 
 ### Unité de mesure de la glycémie
 * À aller chercher dans la base de données **OU** entrée par l’utilisateur (Requis)
-* mmol/l par défaut 
-* Choix possibles: **mmol/l** ou **mg/dL**
+* mmol/L par défaut 
+* Choix possibles: **mmol/L** ou **mg/dL**
 * Format texte (String)
 * À enregistrer dans la base de données (Requis)
-
+* **Clé** : ```preferences/uniteGlycemie```
 
 ### Unité de mesure de la taille
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
@@ -90,6 +94,7 @@ TODO
 * Format texte (String)
 * Choix possibles: **pi/po** ou **cm**
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/uniteTaille```
 
 ### Unité de mesure du total des breuvages d’une journée
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
@@ -97,6 +102,7 @@ TODO
 * Format texte (String)
 * Choix possibles: **L**, **mL** ou **on**
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/uniteTotalBreuvages```
 
 ### Unité de mesure de l’alcool
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
@@ -104,6 +110,7 @@ TODO
 * Format texte (String)
 * Choix possibles: **mL** ou **on**
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/uniteAlcool```
 
 ### Format de date
 * À aller chercher dans la base de données de l’application **OU** entré par l’utilisateur
@@ -112,6 +119,7 @@ TODO
 * Si l’option choisie est un format _custom_, le format par défaut est AAAA-MM-JJ, mais il peut être modifié.
 * Choix possibles: **AAAA-MM-JJ**, **JJ-MM-AAAA** ou **MM-JJ-AAAA**
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/formatDate```
 
 ### Langue
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
@@ -119,6 +127,7 @@ TODO
 * Format texte (String)
 * Choix possibles: Anglais, **Français** ou **Espagnol**
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/langue```
 
 ### Liste de repas
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
@@ -127,3 +136,4 @@ TODO
 * L’usager peut ajouter et supprimer des repas
 * L’usager peut rajouter des repas personnalisés à la liste
 * À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/listeRepas```
