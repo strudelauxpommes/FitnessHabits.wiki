@@ -52,4 +52,4 @@ Aucun.
 - Tester l'importation d'un fichier ne contenant pas de données.
     - S'assurer que le module d'importation gère le fait qu'il n'y ait pas de données dans le fichier.
 - Tester l'importation d'un fichier, mais interrompre l'importation (batterie morte, fermer l'application).
-    - **TODO**
+    - S'assurer lors de l'importation que les données soient partiellement importées malgré une interruption matérielle ou humaine.
