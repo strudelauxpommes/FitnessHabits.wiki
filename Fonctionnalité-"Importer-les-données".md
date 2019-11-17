@@ -25,30 +25,31 @@ Utilisateur de l'application.
 1. L'acteur principal clique sur la fonctionnalité **Importer les données**.
 2. L'acteur principal clique sur **Choisir la source d'importation**.
 3. L'acteur principal navigue à travers le système de fichier de son téléphone pour sélectionner le fichier qu'il désire importer.
-4. L'Application affiche un message et détecte le format de fichier sélectionné.
+4. L'Application affiche un message décrivant le format détecté.
 5. L'application affiche un message en décrivant le nombre d'entrées trouvées.
 6. L'acteur principal confirme l'importation des données.
-7. L'application confirme l'importation des données.
+7. L'application lance l'importation des données.
+8. L'application affiche un message décrivant que l'importation a réussi.
 #### Extensions :
 - 4a. Le fichier sélectionné n'est pas dans un format valide pour l'application.
     - 4a1. Un message d'erreur est affiché à l'acteur principal et est invité à choisir un autre fichier.
 - 5a. L'application détecte des entrées invalides lors de l'analyse du fichier à importer.
     - 5a1. L'application affiche un message à l'acteur principal lui indiquant que certaines données sont invalides et demande la confirmation de l'importation des données valides.
-- 7a. L'importation de données n'est pas complétées.
-    - 7a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une importation de données.
+- 7a. L'importation de données n'est pas complétée.
+    - 7a1. L'application affiche un message d'erreur à l'acteur principal et il est réinvité à essayer à nouveau une importation de données.
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
 - Entrée : Accès au système de fichiers du téléphone intelligent par l'application.
-#### Fréquence d'occurence : 
-1 à 2 fois par année.
+#### Fréquence d'occurrence : 
+quelques fois par année.
 #### Divers :  
 Aucun.
 ## Maquettes
 
 ## Liste des cas de tests
-- Tester le cas d'utilisation (cas nominal et extensions) d'exportation d'un fichier.
-- Tester l'importation d'un fichier, mais que le fichier ne contienne pas de données.
+- Tester le cas d'utilisation (cas nominal et extensions) d'importation d'un fichier.
+- Tester l'importation d'un fichier ne contenant pas de données.
     - S'assurer que le module d'importation gère le fait qu'il n'y ait pas de données dans le fichier.
-- Tester l'importation d'un fichier, mais interrompre l'importation(batterie morte, fermer l'application).
+- Tester l'importation d'un fichier, mais interrompre l'importation (batterie morte, fermer l'application).
     - **TODO**
