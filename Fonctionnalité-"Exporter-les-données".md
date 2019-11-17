@@ -55,4 +55,4 @@ Aucun.
 - Tester l'exportation de données, avec aucune donnée dans l'application.
     - S'assurer que le module d'exportation gère le fait qu'il n'y ait pas de données dans l'application.
 - Tester l'exportation d'un fichier, mais interrompre l'exportation (batterie morte, fermer l'application).
-    - S'assurer lors de l'exportation que les données soient partiellement persistées malgré une interruption matérielle ou humaine.
+    - S'assurer lors de l'exportation que les données soient partiellement exportées malgré une interruption matérielle ou humaine.
