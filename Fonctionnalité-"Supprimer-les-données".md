@@ -51,4 +51,4 @@ Aucun.
 - Tester la suppression des données, avec aucune donnée dans l'application.
     - S'assurer que le module de suppression gère le fait qu'il n'y ait pas de données dans l'application.
 - Tester la suppression des données, mais interrompre la suppression (batterie morte, fermer l'application).
-    - **TODO**
+    - S'assurer lors de la suppression que les données soient partiellement supprimées malgré une interruption matérielle ou humaine.
