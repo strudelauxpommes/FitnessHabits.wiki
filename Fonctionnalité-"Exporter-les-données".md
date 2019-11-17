@@ -23,24 +23,27 @@ Utilisateur de l'application.
 - Les données de l'utilisateur sont exportées dans le format choisi.
 #### Cas nominal : 
 1. L'acteur principal clique sur la fonctionnalité **Exporter les données**.
-2. L'acteur principal clique sur l'option **Toutes les catégories**.
-3. L'acteur principal choisi les dates des données qu'il veut exporter.
+2. L'acteur principal clique sur l'option **Toutes les catégories** ou clique sur les catégories à exporter.
+3. L'acteur principal choisi l'intervalle de dates des données à exporter.
+5. L'acteur principal choisi le format CSV pour le fichier d'exportation.
 4. L'acteur principal clique sur le bouton **Exporter**.
-5. L'acteur principal choisi le format du fichier d'exportation (JSON).
 6. L'application affiche un message de confirmation à l'acteur principal.
+7. L'acteur principal confirme son choix.
+8. L'application lance l'exportation des données dans un fichier CSV.
+9. L'application affiche un message décrivant que l'exportation a réussi.
 #### Extensions :
 - 3a. Les dates sélectionnées ne sont pas valides.
     - 3a1. L'application affiche un message d'erreur spécifiant la ou les dates invalides et invite l'acteur principal à saisir de nouvelles dates.
-- 5a. L'acteur souhaite exporter ses données dans le format CSV.
-    - 5a1. L'acteur recommence le processus d'exportation de données en sélectionnant CSV dans le format du fichier d'exportation.
-- 6a. L'exportation de données n'est pas complétées.
-    - 6a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une exportation de données.
+- 5a. L'acteur souhaite exporter ses données dans le format JSON.
+    - 5a1. L'acteur recommence le processus d'exportation de données en sélectionnant JSON dans le format du fichier d'exportation.
+- 8a. L'exportation de données n'est pas complétées.
+    - 8a1. L'application affiche un message d'erreur à l'acteur principal et il est réinvité à essayer à nouveau une exportation de données.
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
 - Entrée : Clavier tactile d'un téléphone intelligent.
 - Sortie : Fichier dans le format demandé.
-#### Fréquence d'occurence : 
+#### Fréquence d'occurrence : 
 Zéro à quelques fois par semaine
 #### Divers :  
 Aucun.
@@ -49,7 +52,7 @@ Aucun.
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation (cas nominal et extensions) d'exportation d'un fichier.
-- Tester l'exportation d'un fichier, mais que l'application n'ait pas de données.
+- Tester l'exportation de données, avec aucune donnée dans l'application.
     - S'assurer que le module d'exportation gère le fait qu'il n'y ait pas de données dans l'application.
-- Tester l'exportation d'un fichier, mais interrompre l'exportation(batterie morte, fermer l'application).
-    - S'assurer lors de l'exportation que les données soient persistées malgré une interruption matérielle ou humaine.
+- Tester l'exportation d'un fichier, mais interrompre l'exportation (batterie morte, fermer l'application).
+    - S'assurer lors de l'exportation que les données soient partiellement persistées malgré une interruption matérielle ou humaine.
