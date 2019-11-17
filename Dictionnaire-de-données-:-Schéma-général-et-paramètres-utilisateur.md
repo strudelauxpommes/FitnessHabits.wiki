@@ -39,7 +39,7 @@ Devrait se décomposer en plusieurs clés-valeurs :
 "Repas/lipides/soir":  0
 ```
 ### Interface Dal
-TODO
+Voir la page [[Interface Dal]] pour son utilisation
 
 ## 1 - Paramètres
 
