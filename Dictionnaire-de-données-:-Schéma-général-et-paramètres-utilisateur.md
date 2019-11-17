@@ -73,6 +73,7 @@ TODO
 * kg par défaut
 * Format texte (String)
 * Choix possibles: **lbs** ou **kg**
+* Optionnel: L'utilisateur peut ajouter son pourcentage de gras ( en %)
 * À enregistrer dans la base de données (Requis)
 
 ### Unité de mesure de la glycémie
