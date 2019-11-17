@@ -35,3 +35,6 @@ Voir la section [Unité de mesure glycémie](https://github.com/strudelauxpommes
 ## Maquettes
 
 ## Liste des cas de tests
+
+- Tester le cas nominal
+- Tester l'ajout du taux de glycémie à la couche des données
