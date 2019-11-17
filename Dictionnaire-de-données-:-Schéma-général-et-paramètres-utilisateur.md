@@ -1,6 +1,26 @@
-## 0 - DAL (Data Access Layer)
+## 0 - DAL (Data Access Layer) 
 
-TODO
+La couche d'accès aux données (DAL) expose une interface simple entre l'application et le module de persistance des données. Les données sont représentées par des clés et des valeurs.
+
+    Bien qu'aucune mesure actuelle n'impose le respect du format des clés et des valeurs, nous pouvons à tout moment exiger le respect de ces conditions.
+
+
+### Valeurs
+
+Les valeurs acceptent toutes les valeurs de  [json](https://json.org/) à l'exclusion des objets.
+
+### Clés
+
+Chaque clé doit contenir un espace de nom pour assurer l'unicité des noms. Les noms dépendent de chaque équipe, mais elles devraient suivre la convention suivante : `nom du module/nom pertinent pour la valeur`. Par exemple, les clés pour entreposer le nom et l'age de l'utilisateur sont `profile/nom` et `profile/age` respectivement.
+
+
+#### Objets imbriqués
+
+Dans la section précédente, les valeurs imbriquées ne sont pas autorisées dans la valeur. Toutefois, les clés peuvent ajouter des suffixes et imiter le comportement des objets imbriqués. Par exemple, `food/strudel/calorie` et `food/strudel/quantité`.
+
+    Cette décision fut prise pour limiter la connaissance entre le DAL et la fonction d'exportation.
+
+
 
 ## 1 - Paramètres
 
