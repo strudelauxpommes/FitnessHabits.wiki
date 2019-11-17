@@ -33,14 +33,14 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Extensions :
 - Aucune
 #### Spécifications particulières :
-- Aucune
+- Les changements sont enregistrées automatiquement.
 #### Liste des variantes des données et des technologies :
 - Entrée: Clavier tactile
 #### Fréquence d'occurence :
 - Une à deux fois.
 #### Divers :
-- Aucun
-
+- Aucun  
+ 
 ### Cas d'utilisation 2 : Choisir ses unités de mesures
 #### Périmètre : 
 - La configuration des paramètres, section préférence.
@@ -58,24 +58,25 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 1. L'utilisateur clique sur l'onglet **Paramètres**.
 2. L'utilisateur clique sur l'onglet **Préférences**.
 3. L'utilisateur choisi l'unité de mesure pour son poids corporel.
-4. L'utilisateur choisi l'unité de mesure pour sa taille.
-5. L'utilisateur choisi l'unité de mesure de ses breuvages.
-6. L'utilisateur choisi l'unité de mesure de ses breuvages d'une journée.
-7. L'utilisateur choisi l'unité de mesure de son alcool.
-8. L'utilisateur choisi l'unité de mesure pour sa taille.
-9. L'utilisateur quitte la page de modification des préférence.
+4. L'utilisateur choisi l'unité de mesure pour sa glycémie.
+5. L'utilisateur choisi l'unité de mesure pour sa taille.
+6. L'utilisateur choisi l'unité de mesure de ses breuvages.
+7. L'utilisateur choisi l'unité de mesure de ses breuvages d'une journée.
+8. L'utilisateur choisi l'unité de mesure de son alcool.
+9. L'utilisateur choisi l'unité de mesure pour sa taille.
+10. L'utilisateur quitte la page de modification des préférence.
 #### Extensions :
 - Aucune
 #### Spécifications particulières :
-- Aucune
+- Les changements sont enregistrés automatiquement.
 #### Liste des variantes des données et des technologies :
 - Entrée: Clavier tactile
 #### Fréquence d'occurence :
 - Zéro à une fois par semaine.
 #### Divers :
-- Aucun
+- Aucun  
 
-### Cas d'utilisation 3 : Choisir ses repas
+### Cas d'utilisation 3 : Choisir ses catégories de repas
 #### Périmètre : 
 - La configuration des paramètres, section préférence.
 #### Niveau : 
@@ -87,27 +88,27 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Préconditions :
 - L'utilisateur à déjà lancé l'application.
 #### Garanties en cas de succès : 
-- Le profil à été modifié.
+- Les préférences ont été modifiées.
 #### Cas nominal : 
 1. L'utilisateur clique sur l'onglet **Paramètres**.
 2. L'utilisateur clique sur l'onglet **Préférences**.
-3. L'utilisateur ajoute un repas de la journée.
+3. L'utilisateur ajoute une catégorie de repas.
 4. L'utilisateur quitte la page de modification des préférences.
 #### Extensions :
-3.a L'utilisateur modifie un repas de la journée.
-3.b L'utilisateur supprime un repas de la journée.
+3.a L'utilisateur modifie une catégorie de repas.
+3.b L'utilisateur supprime une catégorie de repas.
 #### Spécifications particulières :
-- Aucune
+- Les changements sont enregistrés automatiquement.
 #### Liste des variantes des données et des technologies :
 - Entrée: Clavier tactile
 #### Fréquence d'occurence :
 - Zéro à une fois par semaine.
 #### Divers :
-- Aucun
+- Aucun  
 
 ### Cas d'utilisation 4 : Choisir ses paramètres de région
 #### Périmètre : 
-- La configuration des paramètres, section préférence.
+- La configuration des paramètres, section préférences.
 #### Niveau : 
 - But utilisateur
 #### Acteurs principaux :
@@ -117,7 +118,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Préconditions :
 - L'utilisateur à déjà lancé l'application.
 #### Garanties en cas de succès : 
-- Le profil à été modifié.
+- Les préférences ont été modifiées.
 #### Cas nominal : 
 1. L'utilisateur clique sur l'onglet **Paramètres**.
 2. L'utilisateur clique sur l'onglet **Préférences**.
@@ -127,17 +128,23 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Extensions :
 - Aucune
 #### Spécifications particulières :
-- Aucune
+- Les changements sont enregistrés automatiquement.
 #### Liste des variantes des données et des technologies :
 - Entrée: Clavier tactile
 #### Fréquence d'occurence :
 - Une à deux fois.
 #### Divers :
-- Aucun
+- Aucun  
 
 ## Maquettes
 
 ## Liste des cas de tests
-- Tester l'interface utilisateur (la navigation, les boutons,les onglets, etc)
+- Tester l'interface utilisateur : 
+   - Navigation
+   - Boutons fonctionnels
+   - L'entrée du clavier
 - Tester que les informations sont enregistrées automatiquement.
-- Tester la liste des repas (ajouter un repas, modifier un repas, supprimer un repas)
+- Tester la liste des repas : 
+   - Ajouter une catégorie de repas
+   - Supprimer une catégorie de repas
+   - Modifier une catégorie de repas
