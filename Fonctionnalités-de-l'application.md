@@ -6,7 +6,7 @@
 
 [[Fonctionnalité "Paramètres"]]
 
-[[ Fonctionnalité "Poids"]]
+[[Fonctionnalité "Poids"]]
 
 (Suivre le même gabarit svp !)
 
