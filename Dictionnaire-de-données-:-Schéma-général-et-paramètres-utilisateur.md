@@ -75,6 +75,13 @@ TODO
 * Choix possibles: **lbs** ou **kg**
 * À enregistrer dans la base de données (Requis)
 
+### Unité de mesure de la glycémie
+* À aller chercher dans la base de données **OU** entrée par l’utilisateur (Requis)
+* mmol/l par défaut 
+* Choix possibles: **mmol/l** ou **mg/dL**
+* Format texte (String)
+* À enregistrer dans la base de données (Requis)
+
 
 ### Unité de mesure de la taille
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
