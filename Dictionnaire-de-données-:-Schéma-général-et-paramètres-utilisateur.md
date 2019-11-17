@@ -20,6 +20,24 @@ Dans la section précédente, les valeurs imbriquées ne sont pas autorisées da
 
     Cette décision fut prise pour limiter la connaissance entre le DAL et la fonction d'exportation.
 
+Par exemple, la clé-valeur (la liste des repas devrait être prise des paramètres, ici ce n'est qu'un exemple) :
+```
+"Repas/lipides":    {
+                        "unite" : "g"
+                        "matin": 30
+                        "midi":40
+                        "souper":20
+                        "soir":0
+                    }
+```
+Devrait se décomposer en plusieurs clés-valeurs :
+```
+"Repas/lipides/unite":  "g"
+"Repas/lipides/matin":  30
+"Repas/lipides/midi":  40
+"Repas/lipides/souper":  20
+"Repas/lipides/soir":  0
+```
 
 
 ## 1 - Paramètres
