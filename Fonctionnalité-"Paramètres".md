@@ -137,6 +137,10 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 - Aucun  
 
 ## Maquettes
+![Maquette1-1](https://i.imgur.com/yaWXXDb.png)
+![Maquette1-2](https://i.imgur.com/nA6UYpb.png)
+![Maquette1-3](https://i.imgur.com/sthhOpr.png)
+![Maquette1-4](https://i.imgur.com/D1MMmAd.png)
 
 ## Liste des cas de tests
 - Tester l'interface utilisateur : 
