@@ -23,31 +23,32 @@ Utilisateur de l'application.
 - Les données de l'utilisateur sont supprimées de l'application.
 #### Cas nominal : 
 1. L'acteur principal clique sur la fonctionnalité **Supprimer les données**.
-2. L'acteur principal choisi la date sur l'option **Supprimer les données jusqu’à **.
+2. L'acteur principal choisi la date sur l'option **Supprimer les données jusqu’à**.
 3. L'acteur principal clique sur le bouton **Supprimer**.
-4. L'application affiche un message de confirmation des données.
+4. L'application affiche un message de confirmation de suppression des données.
 5. L'acteur principal confirme qu'il souhaite supprimer ses données.
-6. L'application affiche un message de confirmation que les données entre la date entrée et la date du jour ont été supprimées.
+6. L'application affiche un message de confirmation que les données jusqu'à la date saisie ont été supprimées.
 
 #### Extensions :
 - 2a. L'acteur principal ne change pas la date par défaut qui est inscrite (3 mois avant la date du jour) et clique immédiatement sur le bouton **Supprimer**.
 - 2b. La date sélectionnée n'est pas valide.
-    -2b1. L'application affiche un message d'erreur spécifiant la date invalide et invite l'acteur principal à saisir une nouvelle date.
+    - 2b1. L'application affiche un message d'erreur spécifiant que la date est invalide et invite l'acteur principal à saisir une nouvelle date.
 - 6a. La suppression de données n'est pas complétées.
-    - 7a1. L'application affiche un message d'erreur à l'acteur principal et est réinvité à essayer à nouveau une suppression de données.
+    - 6a1. L'application affiche un message d'erreur à l'acteur principal et il est réinvité à essayer de nouveau une suppression de données.
+
 #### Spécifications particulières :
 Aucune.
 #### Liste des variantes des données et des technologies : 
 - Entrée : Clavier tactile d'un téléphone intelligent.
-#### Fréquence d'occurence : 
-Zéro a quelques fois durant l'utilisation de l'application.
+#### Fréquence d’occurrence : 
+Zéro à quelques fois durant l'utilisation de l'application.
 #### Divers :  
 Aucun.
 ## Maquettes
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation (cas nominal et extensions) de suppression des données.
-- Tester la suppression des données, mais que l'application n'ait pas de données.
+- Tester la suppression des données, avec aucune donnée dans l'application.
     - S'assurer que le module de suppression gère le fait qu'il n'y ait pas de données dans l'application.
-- Tester la suppression des données, mais interrompre l'exportation(batterie morte, fermer l'application).
+- Tester la suppression des données, mais interrompre la suppression (batterie morte, fermer l'application).
     - **TODO**
