@@ -8,6 +8,8 @@
 
 [[Fonctionnalité "Poids"]]
 
+[[Fonctionnalité "Glycémie"]]
+
 (Suivre le même gabarit svp !)
 
 [[Fonctionnalité "X"]]
