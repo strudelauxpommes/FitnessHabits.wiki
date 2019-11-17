@@ -11,7 +11,7 @@ Les valeurs acceptent toutes les valeurs de  [json](https://json.org/) à l'excl
 
 ### Clés
 
-Chaque clé doit contenir un espace de nom pour assurer l'unicité des noms. Les noms dépendent de chaque équipe, mais elles devraient suivre la convention suivante : `nom du module/nom pertinent pour la valeur`. Par exemple, les clés pour entreposer le nom et l'age de l'utilisateur sont `profile/nom` et `profile/age` respectivement.
+Chaque clé doit contenir un espace de nom pour assurer l'unicité des noms. Les noms dépendent de chaque équipe, mais elles devraient suivre la convention suivante : `nom du module/nom pertinent pour la valeur`. Par exemple, les clés pour entreposer le nom et l'age de l'utilisateur sont `profil/nom` et `profil/age` respectivement.
 
 
 #### Objets imbriqués
