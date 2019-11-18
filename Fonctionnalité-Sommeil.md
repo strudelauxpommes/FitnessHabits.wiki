@@ -111,15 +111,15 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 
 ## Liste des cas de tests:
 
-Tester le cas nominal d'entrée des heures de sommeils
-Entrer des heures valides
-Entrer des heures non valides
-Entrer un nombre d’éveil valide/non valide
-Tester le cas nominal de modification des données de sommeil
-Entrer des heures valides
-Entrer des heures non valides
-Entrer un nombre d’éveil valide/non valide
-Tester le cas nominal pour commenter le sommeil
+- Tester le cas nominal d'entrée des heures de sommeils
+- Entrer des heures valides
+- Entrer des heures non valides
+- Entrer un nombre d’éveil valide/non valide
+- Tester le cas nominal de modification des données de sommeil
+- Entrer des heures valides
+- Entrer des heures non valides
+- Entrer un nombre d’éveil valide/non valide
+- Tester le cas nominal pour commenter le sommeil
 Vérifier que le commentaire est bien enregistré et associé à la bonne entrée de sommeil
 Tester le cas nominal d’ajout de l’humeur du sommeil
 Vérifier que l’humeur est bien enregistrée et associée à la bonne entrée de sommeil
