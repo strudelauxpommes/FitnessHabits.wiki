@@ -75,12 +75,12 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 #### Garanties en cas de succès:
 - Le commentaire est associé au cycle de sommeil
 #### Cas nominal:
-    1. L’acteur principal choisit la section sommeil
-    2. L’acteur principal appuie sur la rubrique sommeil pour accéder au sommeil detaillé
-    3. L’acteur principal sélectionne une entrée de sommeil de la liste
-    4. L’acteur swipe vers la gauche sur l’entrée et appuie sur l'icône représentant info
-    5. L’acteur écrit son commentaire dans l’espace dédié
-    6. L’acteur appuie sur le bouton ajouter pour confirmer son commentaire
+1. L’acteur principal choisit la section sommeil
+2. L’acteur principal appuie sur la rubrique sommeil pour accéder au sommeil detaillé
+3. L’acteur principal sélectionne une entrée de sommeil de la liste
+4. L’acteur swipe vers la gauche sur l’entrée et appuie sur l'icône représentant info
+5. L’acteur écrit son commentaire dans l’espace dédié
+6. L’acteur appuie sur le bouton ajouter pour confirmer son commentaire
 
 #### Extensions:
 
@@ -98,12 +98,12 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 #### Garanties en cas de succès:
 - Un émoticône représentant l’humeur de l’utilisateur est associé a l’entrée de sommeil
 #### Cas nominal:
-    1. L’acteur principal choisit la section sommeil
-    2. L’acteur principal appuie sur la rubrique sommeil pour accéder au sommeil detaillé
-    3. L’acteur principal sélectionne une entrée de sommeil de la liste
-    4. L’acteur swipe vers la gauche sur l’entrée et appuie sur l'icône représentant humeur
-    5. L’acteur choisit son émoticône selon son humeur
-    6. L’acteur confirme son choix en appuyant sur OK
+1. L’acteur principal choisit la section sommeil
+2. L’acteur principal appuie sur la rubrique sommeil pour accéder au sommeil detaillé
+3. L’acteur principal sélectionne une entrée de sommeil de la liste
+4. L’acteur swipe vers la gauche sur l’entrée et appuie sur l'icône représentant humeur
+5. L’acteur choisit son émoticône selon son humeur
+6. L’acteur confirme son choix en appuyant sur OK
 
 ## Extensions:
 
