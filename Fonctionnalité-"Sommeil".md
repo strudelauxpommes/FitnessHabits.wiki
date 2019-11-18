@@ -6,7 +6,7 @@ Pour les outils et librairies, voir la section Guide du développeur, section Li
 
 ## DICTIONNAIRE DE DONNÉES
 
-Voir la section Sommeil dans la section Dictionnaire de données
+Voir la section Sommeil dans la section [[Dictionnaire de données]]
 
 
 ## Cas d’utilisation
