@@ -46,6 +46,7 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ```sh
     $ npx cap update
     ```
+- Si vous voulez **mettre à jour** le dossier android, suite à des **modifications**, lancez la commande `npx cap sync` pour mettre à jour votre build.
 - Lancez la simulation avec `npx cap open android`. [Android Studio] se lancera et configurera automatiquement le projet android.
 - Créez un [nouvel appareil virtuel], puis lancez la simulation avec le bouton `play`.
 - Le cas échéant, lancez un serveur statique avec votre application dans le navigateur :
