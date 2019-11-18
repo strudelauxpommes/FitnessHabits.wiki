@@ -11,44 +11,44 @@ Voir la section Sommeil dans la section Dictionnaire de données
 
 ## Cas d’utilisation
 
-###CAS D’UTILISATION 1: ENTRER LES HEURES DE SOMMEIL
+### CAS D’UTILISATION 1: ENTRER LES HEURES DE SOMMEIL
 
-####Périmètre: 
-####Niveau: 
+#### Périmètre: 
+#### Niveau: 
 - But utilisateur
-####Acteurs Principaux: 
+#### Acteurs Principaux: 
 - L’utilisateur
-####Parties prenantes et intérêts: 
+#### Parties prenantes et intérêts: 
 - L’Utilisateur souhaite entrer ses données de sommeil
-####Preconditions:
+#### Preconditions:
 - L’utilisateur a lancé l’application et il a des données à entrer
-####Garanties en cas de succès:
+#### Garanties en cas de succès:
 - Les données de sommeil sont ajouté à la liste de sommeil
-####Cas nominal:
+#### Cas nominal:
     1.L’acteur principal choisit la section sommeil
     2. L’acteur principal entre l’heure de début
 3. L’acteur principal entre l’heure de fin
 4. L’acteur principal entre le nombre de réveils
 5. L’acteur principal appui sur le bouton d’ajout
 6. La nouvelle ligne de sommeil est ajouté à la liste
-####Extensions:
+#### Extensions:
 5a - L’heure de début, l’heure de fin et/ou le nombre de réveils n’est pas valide
 Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 
-###CAS D’UTILISATION 2: MODIFIER HEURES DE SOMMEIL
+### CAS D’UTILISATION 2: MODIFIER HEURES DE SOMMEIL
 
-####Périmètre:
-####Niveau:
+#### Périmètre:
+#### Niveau:
 - But utilisateur
-####Acteurs Principaux:
+#### Acteurs Principaux:
 - L’utilisateur
-####Parties prenantes et intérêts:
+#### Parties prenantes et intérêts:
 - L’utilisateur souhaite modifier des heures de sommeil entré précédemment
-####Preconditions:
+#### Preconditions:
 - L’utilisateur a déjà entré des données de sommeil
-####Garanties en cas de succès:
+#### Garanties en cas de succès:
 - Les changements apportés aux données seront sauvegardés
-####Cas nominal:
+#### Cas nominal:
     1.L’acteur principal choisit la section sommeil
 2. L’acteur principal appui sur le bouton SOMMEIL qui mène à la section Sommeil détaillé
 3. L’acteur principal sélectionne la ligne de sommeil à modifier et la glisse vers la gauche
@@ -61,20 +61,20 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 
 
-###CAS D’UTILISATION 3: COMMENTER LE SOMMEIL
+### CAS D’UTILISATION 3: COMMENTER LE SOMMEIL
 
-####Périmètre:
-####Niveau:
+#### Périmètre:
+#### Niveau:
 - But utilisateur
-####Acteurs Principaux:
+#### Acteurs Principaux:
 - L’utilisateur
-####Parties prenantes et intérêts:
+#### Parties prenantes et intérêts:
 - L’utilisateur souhaite commenter son sommeil
-####Preconditions:
+#### Preconditions:
 - L’utilisateur a déjà entré ses données de sommeil
-####Garanties en cas de succès:
+#### Garanties en cas de succès:
 - Le commentaire est associé au cycle de sommeil
-####Cas nominal:
+#### Cas nominal:
     1. L’acteur principal choisit la section sommeil
     2. L’acteur principal appuie sur la rubrique sommeil pour accéder au sommeil detaillé
     3. L’acteur principal sélectionne une entrée de sommeil de la liste
@@ -82,22 +82,22 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
     5. L’acteur écrit son commentaire dans l’espace dédié
     6. L’acteur appuie sur le bouton ajouter pour confirmer son commentaire
 
-####Extensions:
+#### Extensions:
 
-###CAS D’UTILISATION 4: CHOISIR HUMEUR AU RÉVEIL
+### CAS D’UTILISATION 4: CHOISIR HUMEUR AU RÉVEIL
 
-####Périmètre:
-####Niveau:
+#### Périmètre:
+#### Niveau:
 - But utilisateur
-####Acteurs Principaux:
+#### Acteurs Principaux:
 - L’utilisateur
-####Parties prenantes et intérêts:
+#### Parties prenantes et intérêts:
 - L’utilisateur souhaite choisir son humeur de sommeil
-####Preconditions:
+#### Preconditions:
 - L’utilisateur a déjà entré ses données de sommeil
-####Garanties en cas de succès:
+#### Garanties en cas de succès:
 - Un émoticône représentant l’humeur de l’utilisateur est associé a l’entrée de sommeil
-####Cas nominal:
+#### Cas nominal:
     1.L’acteur principal choisit la section sommeil
     2. L’acteur principal appuie sur la rubrique sommeil pour accéder au sommeil detaillé
     3. L’acteur principal sélectionne une entrée de sommeil de la liste
@@ -105,11 +105,11 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
     5. L’acteur choisit son émoticône selon son humeur
     6. L’acteur confirme son choix en appuyant sur OK
 
-##Extensions:
+## Extensions:
 
-##Maquettes:
+## Maquettes:
 
-##Liste des cas de tests:
+## Liste des cas de tests:
 
 Tester le cas nominal d'entrée des heures de sommeils
 Entrer des heures valides
