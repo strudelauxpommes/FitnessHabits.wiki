@@ -1,7 +1,7 @@
 ### SOMMEIL
 
 
-## HEURE DE DÉBUT DE SOMMEIL
+# HEURE DE DÉBUT DE SOMMEIL
 
 
 * Nombre entier
@@ -14,7 +14,7 @@
 
 
 
-## HEURE DE FIN DE SOMMEIL
+# HEURE DE FIN DE SOMMEIL
 
 * Nombre entier
 * 4 caractères maximum entre 0000 et 2359
@@ -34,7 +34,7 @@
 * Disponible dans la partie SOMMEIL SOMMAIRE
 
 
-## NOMBRE DE RÉVEILS DANS UNE NUIT
+# NOMBRE DE RÉVEILS DANS UNE NUIT
 
 * Nombre entier
 * Doit être un nombre entier
@@ -42,7 +42,7 @@
 * Donnée entrée
 * Disponible dans la partie SOMMEIL SOMMAIRE et SOMMEIL DÉTAILLÉ
 
-## COMMENTAIRES SUR LE SOMMEIL
+# COMMENTAIRES SUR LE SOMMEIL
 
 * Texte
 * Maximum 250 caractères
@@ -51,7 +51,7 @@
 * Disponible seulement dans la partie SOMMEIL DÉTAILLÉ
 
 
-## DURÉE MOYENNE DU SOMMEIL DES 7 DERNIERS JOURS
+# DURÉE MOYENNE DU SOMMEIL DES 7 DERNIERS JOURS
 
 * Temps en format (99:99)
 * 4 caractères maximum entre 0000 et 2359
@@ -61,7 +61,7 @@
 * Disponible dans la partie SOMMEIL SOMMAIRE et SOMMEIL DÉTAILLÉ
 
 
-## HUMEUR AU RÉVEIL
+# HUMEUR AU RÉVEIL
 
 * Sélection d'émoticones
 * 6 humeurs entre Super, De bonne humeur, Neutre, Grognon, Fatigué, Dépressif
