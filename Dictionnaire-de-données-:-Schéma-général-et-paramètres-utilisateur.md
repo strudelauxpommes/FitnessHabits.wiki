@@ -96,6 +96,14 @@ Voir la page [[Interface Dal]] pour son utilisation
 * À enregistrer dans la base de données (Requis)
 * **Clé** : ```preferences/uniteTaille```
 
+### Unité de mesure des breuvages
+* À aller chercher dans la base de données de l'application **OU** entrée par l'utilisateur
+* mL par défaut
+* Format texte (String)
+* Choix possibles: **mL** ou **on**
+* À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/uniteBreuvages```
+
 ### Unité de mesure du total des breuvages d’une journée
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
 * mL par défaut
