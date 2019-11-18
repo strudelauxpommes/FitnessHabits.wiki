@@ -10,6 +10,8 @@
 
 [[Fonctionnalité "Glycémie"]]
 
+[[Fonctionnalité "Sommeil"]]
+
 (Suivre le même gabarit svp !)
 
 [[Fonctionnalité "X"]]
