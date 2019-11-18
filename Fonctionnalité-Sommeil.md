@@ -25,14 +25,14 @@ Voir la section Sommeil dans la section Dictionnaire de données
 #### Garanties en cas de succès:
 - Les données de sommeil sont ajouté à la liste de sommeil
 #### Cas nominal:
-    1.L’acteur principal choisit la section sommeil
-    2. L’acteur principal entre l’heure de début
+1. L’acteur principal choisit la section sommeil
+2. L’acteur principal entre l’heure de début
 3. L’acteur principal entre l’heure de fin
 4. L’acteur principal entre le nombre de réveils
 5. L’acteur principal appui sur le bouton d’ajout
 6. La nouvelle ligne de sommeil est ajouté à la liste
 #### Extensions:
-5a - L’heure de début, l’heure de fin et/ou le nombre de réveils n’est pas valide
+5a.  L’heure de début, l’heure de fin et/ou le nombre de réveils n’est pas valide
 Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 
 ### CAS D’UTILISATION 2: MODIFIER HEURES DE SOMMEIL
@@ -49,7 +49,7 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 #### Garanties en cas de succès:
 - Les changements apportés aux données seront sauvegardés
 #### Cas nominal:
-    1.L’acteur principal choisit la section sommeil
+1. L’acteur principal choisit la section sommeil
 2. L’acteur principal appui sur le bouton SOMMEIL qui mène à la section Sommeil détaillé
 3. L’acteur principal sélectionne la ligne de sommeil à modifier et la glisse vers la gauche
 4. L’acteur principal appui sur le bouton de modification
@@ -57,7 +57,7 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 6. L’acteur principal confirme ses modifications en appuyant sur le bouton AJOUTER
 7. Les données sont modifiées dans la liste de sommeil
 ####Extensions:
-6a - L’heure de début, l’heure de fin et/ou le nombre de réveils n’est pas valide
+6a. - L’heure de début, l’heure de fin et/ou le nombre de réveils n’est pas valide
 Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 
 
@@ -98,10 +98,10 @@ Un message d’erreur s’affiche, indiquant les champs n’étant pas valide
 #### Garanties en cas de succès:
 - Un émoticône représentant l’humeur de l’utilisateur est associé a l’entrée de sommeil
 #### Cas nominal:
-    1.L’acteur principal choisit la section sommeil
+    1. L’acteur principal choisit la section sommeil
     2. L’acteur principal appuie sur la rubrique sommeil pour accéder au sommeil detaillé
     3. L’acteur principal sélectionne une entrée de sommeil de la liste
-4. L’acteur swipe vers la gauche sur l’entrée et appuie sur l'icône représentant humeur
+    4. L’acteur swipe vers la gauche sur l’entrée et appuie sur l'icône représentant humeur
     5. L’acteur choisit son émoticône selon son humeur
     6. L’acteur confirme son choix en appuyant sur OK
 
