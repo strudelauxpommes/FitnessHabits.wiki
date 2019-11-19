@@ -21,6 +21,7 @@
 ## Aliment
 
 * Objet JSON représentant une consommation
+* **name** : String pour le nom de l'aliment
 * **fat** : entier pour le nombre de lipides
 * **protein** : entier pour le nombre de protéines
 * **carbs** : entier pour le nombre de glucides net
