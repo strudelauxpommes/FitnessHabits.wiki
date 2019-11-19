@@ -45,9 +45,9 @@ Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
 #### Parties prenantes et intérêts :
      La nourriture existe déjà et l'utilisateur n'aura pas besoin de remplir tous les champs 
 #### Préconditions :
-L'utilisateur doit être sur la page sommaire 
+     L'utilisateur doit être sur la page sommaire 
 #### Garanties en cas de succès : 
-Les champs sont automatiquement remplis pour la nourriture entré
+     Les champs sont automatiquement remplis pour la nourriture entré
 #### Cas nominal : 
 1. L'utilisateur clique sur Nourriture 
 2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
