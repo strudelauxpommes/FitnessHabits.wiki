@@ -26,10 +26,10 @@ Voir la section {INSERT-LINK-HERE}
     * La nourriture doit être enregistré dans la base donnée 
     * La nourriture doit apparaître dans la page sommaire
 #### Cas nominal : 
-1- L'utilisateur clique sur Nourriture 
-2- L'utilisateur clique sur le repas de la journée qu'il vient de manger 
-3- L'utilisateur ajoute le nom de la nourriture 
-4- L'utilisateur remplit les cases suivantes : taille de la portion ,quantité de portion , quantité de glucide ,quantité de protéine ,  quantité de lipide 
+1. L'utilisateur clique sur Nourriture 
+2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
+3. L'utilisateur ajoute le nom de la nourriture 
+4. L'utilisateur remplit les cases suivantes : taille de la portion ,quantité de portion , quantité de glucide ,quantité de protéine ,  quantité de lipide 
 #### Extensions :
 
 #### Spécifications particulières :
