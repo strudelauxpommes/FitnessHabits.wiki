@@ -6,6 +6,8 @@ Pour les outils et librairies, voir la section [Guide du développeur](https://g
 
 - le calcul de L'IMC requiert la [taille](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Sch%C3%A9ma-g%C3%A9n%C3%A9ral-et-param%C3%A8tres-utilisateur#unit%C3%A9-de-mesure-de-la-glyc%C3%A9mie)  de l'utilisateur, qui est contenu dans le profil de l'utilisateur
 
+- La date active
+
 
 
 ## Dictionnaire des données 
