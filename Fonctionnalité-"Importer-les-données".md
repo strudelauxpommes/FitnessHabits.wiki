@@ -42,7 +42,7 @@ Aucune.
 #### Liste des variantes des données et des technologies : 
 - Entrée : Accès au système de fichiers du téléphone intelligent par l'application.
 #### Fréquence d'occurrence : 
-quelques fois par année.
+Quelques fois par année.
 #### Divers :  
 Aucun.
 ## Maquettes
