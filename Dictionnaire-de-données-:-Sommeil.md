@@ -1,6 +1,8 @@
 # SOMMEIL
 
 * **Clé** : ```sleep/date```
+* **Clé** : object JSON contenant la liste des sommeils de la journée
+
 
 ## HEURE DE DÉBUT DE SOMMEIL
 
