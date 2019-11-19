@@ -3,7 +3,15 @@
 - Entrée de texte (ex. libellés d'éléments): clavier Android de base (TBD)
 
 ### Taille des éléments graphiques:
-- Les élément graphiques devraient avoir une hauteur de **24dp** ([Density Independant Pixel](https://developer.android.com/guide/practices/screens_support.html))
+- On utilise les valeurs par défaut (les balises) de Ionic:
+   - Ex.: IonTitle, IonLabel, etc.
+- Éviter d'utiliser les balises HTML --> Utiliser le plus possible les balises offertes par Ionic.
+
+### Sections "Sommaires":
+- Balise Ionic IonCard dont l'ordre à l'intérieur de l'entête (IonCardHeader = IonIcon [medium, par défaut] + IonTitle + IonLabel [plus petit que le title]) sera:
+   1. Logo de l'élément complètement à gauche
+   2. Libellé de l'élément, tout de suite après le logo
+   3. Quantités et/ou informations cumulées, justifiées à droite.
 
 ### Couleurs retenues pour chacune des sous-fonctionnalités
 - Page d'accueil: bleu #4d79ff
