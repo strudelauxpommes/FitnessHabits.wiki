@@ -14,17 +14,17 @@ Voir la section {INSERT-LINK-HERE}
 #### Périmètre :  
       page d’accueil -> page sommaire -> page ajout nourriture 
 #### Niveau : 
-     * But utilisateur
+     But utilisateur
 #### Acteurs principaux : 
-     * Utilisateur
+     Utilisateur
 
 #### Parties prenantes et intérêts :  
 L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
 #### Préconditions : 
 L'utilisateur doit être sur la page sommaire 
 #### Garanties en cas de succès : 
-    * La nourriture doit être enregistré dans la base donnée 
-    * La nourriture doit apparaître dans la page sommaire
+    - La nourriture doit être enregistré dans la base donnée 
+    - La nourriture doit apparaître dans la page sommaire
 #### Cas nominal : 
 1. L'utilisateur clique sur Nourriture 
 2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
