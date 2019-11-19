@@ -16,7 +16,7 @@ Les outils et librairies sont dans la section [Guide du développeur](https://gi
 
 ## Dictionnaire des données 
 
-Le dictionnaire ded données se trouve à la page
+Le dictionnaire des données se trouve à la page #TODO
 
 
 ## Cas d'utilisations
