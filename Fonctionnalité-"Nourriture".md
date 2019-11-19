@@ -19,9 +19,9 @@ Voir la section {INSERT-LINK-HERE}
 * Utilisateur
 
 #### Parties prenantes et intérêts :  
-     L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
+L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
 #### Préconditions : 
-      L'utilisateur doit être sur la page sommaire 
+L'utilisateur doit être sur la page sommaire 
 #### Garanties en cas de succès : 
     * La nourriture doit être enregistré dans la base donnée 
     * La nourriture doit apparaître dans la page sommaire
