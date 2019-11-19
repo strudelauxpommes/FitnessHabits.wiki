@@ -27,6 +27,13 @@ Sommeil
 ## Spaghetti
 - Paramètres
 
+| Nom | Responsabilité |
+| --- | --- |
+| Bun Chhunly Keo | QA | 
+| Sébastien Lamer| gestion de configuration & développpeur |
+| Paule Levasseur | coordonatrice | 
+| Yanis Touati | développeur | 
+
 ## Team A1
 - Activités physiques
 
