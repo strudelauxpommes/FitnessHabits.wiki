@@ -32,9 +32,10 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
      4. L'utilisateur remplit les cases suivantes : taille de la portion ,quantité de portion , quantité de glucide ,quantité de protéine ,  quantité de lipide 
 
 #### Fréquence d'occurence :
-Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
+     Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
 
-
+<br>
+<br>
 ### Cas d'utilisation 2 : Recherche nourriture
 #### Périmètre : 
      page d’accueil -> page sommaire -> page ajout nourriture 
