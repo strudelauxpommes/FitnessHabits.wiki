@@ -30,16 +30,9 @@ L'utilisateur doit être sur la page sommaire
 2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
 3. L'utilisateur ajoute le nom de la nourriture 
 4. L'utilisateur remplit les cases suivantes : taille de la portion ,quantité de portion , quantité de glucide ,quantité de protéine ,  quantité de lipide 
-#### Extensions :
-
-#### Spécifications particulières :
-
-#### Liste des variantes des données et des technologies :
 
 #### Fréquence d'occurence :
-
-#### Divers :
-
+Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
 
 
 ### Cas d'utilisation 2 : Recherche nourriture
@@ -73,7 +66,10 @@ L'utilisateur doit être sur la page sommaire
 
 ## Maquettes
 ![accueil](https://i.imgur.com/BPjKJht.png)    
-
+![sommaire](https://i.imgur.com/NfQMd2j.png)   
+![nourriture](https://i.imgur.com/xB0Ikqf.png)
+![nourriture-detaille](https://i.imgur.com/tY5qXeF.png)
+![nourriture-detaille](https://i.imgur.com/tTZ3ulj.png)
 
 
 ## Liste des cas de tests
