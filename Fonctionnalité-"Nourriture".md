@@ -72,7 +72,7 @@ L'utilisateur doit être sur la page sommaire
  
 
 ## Maquettes
-![accueil](https://imgur.com/a/suq3UWQ)    
+![accueil](https://i.imgur.com/BPjKJht.png)    
 
 
 
