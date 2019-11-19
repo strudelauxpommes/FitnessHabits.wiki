@@ -4,6 +4,8 @@ Pour les outils et librairies, voir la section [Guide du développeur](https://g
 
 ## Exigences et besoins
 
+Date courrante (Équipe Océan) , Entrée Utilisateur
+
 
 ## Dictionnaire des données 
 
@@ -30,9 +32,10 @@ Voir la section [Unité de mesure glycémie](https://github.com/strudelauxpommes
 2. L'utilisateur entre son taux de glycémie , selon l'unité de mesure contenu dans ses paramètres
 3. L'utilisateur clique sur "Enter", le clavier disparaît , le taux de glycémie est calculé, un message adapté au niveau de glycémie est affiché à l'utilisateur.
 
-#### Extensions :
 
 ## Maquettes
+
+![Maquette](https://i.imgur.com/svQ4eCU.png "Maquette")
 
 ## Liste des cas de tests
 
