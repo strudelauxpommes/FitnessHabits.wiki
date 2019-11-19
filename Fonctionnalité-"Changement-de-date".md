@@ -42,10 +42,10 @@ La date ne peut jamais être plus de 3 mois en arrière hors importation
 </details> 
  
 ## Maquettes
-![Maquette1-1](https://i.imgur.com/xaQwboA.jpg | width=285)
-![Maquette1-2](https://i.imgur.com/lu7pJ06.jpg = 285x601)
-![Maquette1-3](https://i.imgur.com/i2H5qga.jpg = 285x601)
-![Maquette1-4](https://i.imgur.com/vX1NRsx.jpg = 285x601)
+<img src="https://i.imgur.com/xaQwboA.jpg" alt="screen1" width="285" height="601">
+<img src="https://i.imgur.com/lu7pJ06.jpg.jpg" alt="screen1" width="285" height="601"> <br />
+<img src="https://i.imgur.com/i2H5qga.jpg" alt="screen1" width="285" height="601">
+<img src="https://i.imgur.com/vX1NRsx.jpg" alt="screen1" width="285" height="601">
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation 1
