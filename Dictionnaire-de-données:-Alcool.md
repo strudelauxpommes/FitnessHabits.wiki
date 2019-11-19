@@ -36,13 +36,15 @@
 
 ## ALCOOL
 * **Clé:** `"alcohol/date"`
-* **Valeur:** `{
-                 "name": "vin rouge",
-                 "volumePerBeverage": 415,
-                 "numberOfBeverages": 1.5,
-                 "isFavorite": true,
-                 "date": "2019-11-23"
-               }`
+* **Valeur:** `
+ { 
+                  "name": "vin rouge", 
+                  "volumePerBeverage": 415, 
+                  "numberOfBeverages": 1.5, 
+                  "isFavorite": true,
+                  "date": "2019-11-23"
+                }
+`
 ### NOM DE L'ALCOOL
 * String
 * **Clé:** alcohol/date/name
