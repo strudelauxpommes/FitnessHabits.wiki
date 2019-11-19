@@ -12,24 +12,24 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
 
 ### Cas d'utilisation 1  : Ajouter nourriture 
 #### Périmètre :  
-      page d’accueil -> page sommaire -> page ajout nourriture 
+     page d’accueil -> page sommaire -> page ajout nourriture 
 #### Niveau : 
      But utilisateur
 #### Acteurs principaux : 
      Utilisateur
 
 #### Parties prenantes et intérêts :  
-L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
+     L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
 #### Préconditions : 
-L'utilisateur doit être sur la page sommaire 
+     L'utilisateur doit être sur la page sommaire 
 #### Garanties en cas de succès : 
     - La nourriture doit être enregistré dans la base donnée 
     - La nourriture doit apparaître dans la page sommaire
 #### Cas nominal : 
-1. L'utilisateur clique sur Nourriture 
-2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
-3. L'utilisateur ajoute le nom de la nourriture 
-4. L'utilisateur remplit les cases suivantes : taille de la portion ,quantité de portion , quantité de glucide ,quantité de protéine ,  quantité de lipide 
+     1. L'utilisateur clique sur Nourriture 
+     2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
+     3. L'utilisateur ajoute le nom de la nourriture 
+     4. L'utilisateur remplit les cases suivantes : taille de la portion ,quantité de portion , quantité de glucide ,quantité de protéine ,  quantité de lipide 
 
 #### Fréquence d'occurence :
 Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
@@ -49,11 +49,11 @@ Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
 #### Garanties en cas de succès : 
      Les champs sont automatiquement remplis pour la nourriture entré
 #### Cas nominal : 
-1. L'utilisateur clique sur Nourriture 
-2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
-3. L'utilisateur ajoute le nom de la nourriture 
-4. L'utilisateur clique sur la nourriture qui s'affiche
-5. L'utilisateur ajoute la quantité de portion consommé
+     1. L'utilisateur clique sur Nourriture 
+     2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
+     3. L'utilisateur ajoute le nom de la nourriture 
+     4. L'utilisateur clique sur la nourriture qui s'affiche
+     5. L'utilisateur ajoute la quantité de portion consommé
 
 
 
@@ -68,6 +68,6 @@ Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
 
 
 ## Liste des cas de tests
-* Tester que l'aliment a été ajouter
-* Tester que l'affichage de la page sommaire marche
-* Tester que le calcul des macronutriments marche
+     * Tester que l'aliment a été ajouter
+     * Tester que l'affichage de la page sommaire marche
+     * Tester que le calcul des macronutriments marche
