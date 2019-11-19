@@ -10,16 +10,16 @@ Voir la section {INSERT-LINK-HERE}
 
 ## Cas d'utilisations
 
-### Cas d'utilisation 1 
-#### Périmètre : 
+### Cas d'utilisation 1  : Ajouter nourriture 
+#### Périmètre :  
 
 #### Niveau : 
 
-#### Acteurs principaux :
+#### Acteurs principaux : Utilisateur
 
-#### Parties prenantes et intérêts :
+#### Parties prenantes et intérêts :  
 
-#### Préconditions :
+#### Préconditions : 
 
 #### Garanties en cas de succès : 
 
@@ -116,6 +116,8 @@ Voir la section {INSERT-LINK-HERE}
  
 
 ## Maquettes
+    
+
 
 
 ## Liste des cas de tests
