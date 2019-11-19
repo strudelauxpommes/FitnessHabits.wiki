@@ -9,7 +9,7 @@ Pour plus de détails, voir [ionic/README](https://github.com/strudelauxpommes/F
 ---
 **REMARQUE**
 
-Prenez garde de ne pas utiliser `sudo` lors d'une installation avec `npm` (ex.: problème de permissions). Lisez plus à ce propos ([Don’t Use `sudo` with `npm`]).
+Prenez garde de ne pas utiliser `sudo` lors d'une installation avec `npm` (ex.: problème de permissions). Lisez plus à ce propos ([Don’t Use `sudo` with `npm`]).  Une solution est d'installer Ionic en local, sans l'option -g, et d'utiliser des commandes de la forme `npx ionic` plutôt que `ionic`
 
 ---
 
@@ -27,7 +27,18 @@ Prenez garde de ne pas utiliser `sudo` lors d'une installation avec `npm` (ex.: 
   $ npm i --save-dev jest
   ```
 Plus d'infos: [npm install]
-- Compilez le projet avec `Ionic build`
+- Compilez le projet avec `npx ionic build`
+
+### Exemple pour macOS/Linux : 
+- Installer Nodejs :  
+	Télécharger depuis https://nodejs.org/fr/ 
+	(choisir la version LTS 12.13.0)  
+- Installer Ionic CLI en local dans un dossier dédié :  
+	`npm install ionic@5.4.6` (ou ionic@latest)  
+- Créer le projet Ionic avec React et Capacitor  
+	`npx ionic start fitnessHabits tabs --type=react --capacitor`  
+	(tabs est un type d'app avec une toolbar en bas, peut être remplacé par autre chose)  
+	Capacitor peut être ajouté par la suite avec ```npx ionic integrations enable capacitor```
 
 ## Lancement
 - L'application peut être simulée avec [Android Studio]. Pour cela, il faudra configurer au préalable [Capacitor]. Dans le fichier `ionic/capacitor.config.json`, ajoutez la configuration suivante :
@@ -46,20 +57,25 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ```sh
     $ npx cap update
     ```
+- Lors de la première fois, générez le dossier **android** avec `npx cap add android`
 - Si vous voulez **mettre à jour** le dossier android, suite à des **modifications**, lancez la commande `npx cap sync` pour mettre à jour votre build.
 - Lancez la simulation avec `npx cap open android`. [Android Studio] se lancera et configurera automatiquement le projet android.
-- Créez un [nouvel appareil virtuel], puis lancez la simulation avec le bouton `play`.
+- Pour gagner du temps, `npx ionic cap run android` permet de mettre à jour le build et d'ouvrir AndroidStudio.
+- Créez un [nouvel appareil virtuel] ou brancher votre téléphone Android (activer le mode debogage usb), puis lancez la simulation avec le bouton `play`.
+- Si vous souhaité d'obtenir le fichier .apk, cliquer sur Build dans la barre du haut, Build Bundle(s)/APK(s) et ensuite Build APK(s). Un message d'avertissement apparaîtra ensuite à l'écran donnant le répertoire dans lequel se trouve le .apk.
+- Dans ce cas, brancher votre téléphone à l'ordinateur et assurez-vous de le mettre en mode MTP (media transfert protocol), glissez le fichier .apk dans votre téléphone.
+- Une fois le fichier .apk dans le téléphone, installer le programme et lancez-le.
+
+### Lancement plus rapide pour développer : 
 - Le cas échéant, lancez un serveur statique avec votre application dans le navigateur :
     ```sh
-    $ serve -s build
+    npx ionic serve
     ```
+- Aussi, il existe un app mobile **Ionic DevApp** permettant d'accéder au serveur statique sur le téléphone.
+- Il faut télécharger l'app, se créer un compte et lancer le serveur avec : 
     ```sh
-    $ ionic serve
-
+    npx ionic serve --devapp
     ```
-- Afin d'obtenir le fichier .apk, cliquer sur Build dans la barre du haut, Build Bundle(s)/APK(s) et ensuite Build APK(s). Un message d'avertissement apparaîtra ensuite à l'écran donnant le répertoire dans lequel se trouve le .apk.
-- Brancher votre téléphone à l'ordinateur et assurez-vous de le mettre en mode MTP (media transfert protocol), glissez le fichier .apk dans votre téléphone.
-- Une fois le fichier .apk dans le téléphone, installer le programme et lancez le.
 
 ## Tests
 - Pour lancer les tests unitaires :
