@@ -12,6 +12,8 @@
 
 [[Fonctionnalité "Sommeil"]]
 
+[[Fonctionnalité "Changement de date"]]
+
 (Suivre le même gabarit svp !)
 
 [[Fonctionnalité "X"]]
