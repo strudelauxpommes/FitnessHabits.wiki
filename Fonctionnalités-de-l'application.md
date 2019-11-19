@@ -14,6 +14,8 @@
 
 [[Fonctionnalité "Changement de date"]]
 
+[[Fonctionnalité "Nourriture"]]
+
 (Suivre le même gabarit svp !)
 
 [[Fonctionnalité "X"]]
