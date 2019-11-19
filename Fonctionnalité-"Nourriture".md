@@ -34,8 +34,8 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
 #### Fréquence d'occurence :
      Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
 
-<br>
-<br>
+<br/>
+<br/>
 ### Cas d'utilisation 2 : Recherche nourriture
 #### Périmètre : 
      page d’accueil -> page sommaire -> page ajout nourriture 
