@@ -37,6 +37,6 @@ Le dictionnaire des données se trouve à la page #TODO
 ## Maquettes
 
 ![Maquette](https://i.imgur.com/rWTmREw.png "Maquette sommaire")
-|[Maquette](https://i.imgur.com/Chwq4c5.png "Maquette détaillé")
+![Maquette](https://i.imgur.com/Chwq4c5.png "Maquette détaillé")
 
 ## Liste des cas de tests
