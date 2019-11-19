@@ -5,7 +5,7 @@ Pour les outils et librairies, voir la section [Guide du développeur](https://g
 Pour les exigences, voir  la section [Guide du développeur](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur).
 
 ## Dictionnaire des données 
-Voir la section {https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-données-:-Nourriture}
+Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-données-:-Nourriture)
 
 
 ## Cas d'utilisations
