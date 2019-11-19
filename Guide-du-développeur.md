@@ -120,6 +120,18 @@ Liens pour visualiser nos deux pages:
 
 On a pas encore utilisé de librairies jusqu'à maintenant.
 
+## Nourriture
+
+Liens pour visualiser nos deux pages:
+
+| url | Description |
+| ------------- | ------------- |
+| /food-add | page pour saisir une nouvelle consommation d'aliment |
+| /food-summary | page pour afficher la liste des aliments consommées pour une journée |
+
+#### Librairies & Dépendances
+- Aucun pour le moment
+
 ## Références
 
 
