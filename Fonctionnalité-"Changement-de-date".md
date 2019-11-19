@@ -4,10 +4,17 @@ Pour les outils et librairies, voir la section [Guide du développeur](https://g
 ## Exigences et besoins
 
 ## Dictionnaire des données 
-Voir la section [Format de date](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-données-%3A-Schéma-général-et-paramètres-utilisateur#format-de-date) dans le [[Dictionnaire de données]] 
+Voir la section [Format de date](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-données-%3A-Schéma-général-et-paramètres-utilisateur#format-de-date) dans le [[Dictionnaire de données]]
+ 
+## Contrainte
+La date ne peut jamais être dans le futur
+
+La date ne peut jamais être plus de 3 mois en arrière hors importation
 
 ## Cas d'utilisations
 ### Cas d'utilisation 1 : Changer la date actuelle
+<details> 
+
 #### Périmètre :
 - La saisie des données dans l'application
 #### Niveau :
@@ -28,6 +35,9 @@ Voir la section [Format de date](https://github.com/strudelauxpommes/FitnessHabi
 - Aucune
 #### Fréquence d’occurrence :
 - Rarement 
+
+</details> 
+ 
 ## Maquettes
 
 ## Liste des cas de tests
