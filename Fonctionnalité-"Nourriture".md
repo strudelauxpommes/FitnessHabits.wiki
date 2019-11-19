@@ -19,17 +19,23 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
      Utilisateur
 
 #### Parties prenantes et intérêts :  
-     L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
+     L'utilisateur veut ajouter la nourriture qu'il vient de consommer
 #### Préconditions : 
-     L'utilisateur doit être sur la page sommaire 
+     - L'application doit être lancé
+     - L'utilisateur doit être sur la page d'ajout de nourriture
+     - L'aliment ne doit pas déjà exister dans la base de données
 #### Garanties en cas de succès : 
-    - La nourriture doit être enregistré dans la base donnée 
+    - La nourriture doit être enregistré dans la base de données 
     - La nourriture doit apparaître dans la page sommaire
+    - La nourriture doit appraître dans la bonne section de repas
+    - Les macronutriments ont les bonnes valeurs selon la quantité
+    - Les macronutriments sont ajoutés à la consommation totale
 #### Cas nominal : 
      1. L'utilisateur clique sur Nourriture 
      2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
-     3. L'utilisateur ajoute le nom de la nourriture 
-     4. L'utilisateur remplit les cases suivantes : taille de la portion ,quantité de portion , quantité de glucide ,quantité de protéine ,  quantité de lipide 
+     3. L'utilisateur entre le nom de la nourriture 
+     4. L'utilisateur remplit les cases suivantes : taille de la portion, quantité de portion, quantité de glucides, quantité de protéines,  quantité de lipides
+     6. L'utilisateur clique sur '+' pour valider l'entrée
 
 #### Fréquence d'occurence :
      Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
@@ -44,21 +50,38 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
 #### Acteurs principaux :
      Utilisateur 
 #### Parties prenantes et intérêts :
-     La nourriture existe déjà et l'utilisateur n'aura pas besoin de remplir tous les champs 
+     L'utilisateur veut ajouter un aliment qu'il a déjà consommé
 #### Préconditions :
-     L'utilisateur doit être sur la page sommaire 
+     - L'utilisateur doit être sur la page d'ajout
+     - L'aliment doit existé dans la base de données
 #### Garanties en cas de succès : 
-     Les champs sont automatiquement remplis pour la nourriture entré
+     Les champs des macronutriments sont automatiquement remplis pour la nourriture
 #### Cas nominal : 
      1. L'utilisateur clique sur Nourriture 
      2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
-     3. L'utilisateur ajoute le nom de la nourriture 
-     4. L'utilisateur clique sur la nourriture qui s'affiche
-     5. L'utilisateur ajoute la quantité de portion consommé
+     3. L'utilisateur entre le nom de la nourriture 
+     4. L'utilisateur sélectionne la nourriture qui désire
+     5. L'utilisateur entre la quantité de portion consommée
+     6. L'utilisateur clique sur '+' pour valider l'entrée
 
 
+### 3 - Bilan
+#### Périmètre : 
+     page d’accueil -> page sommaire -> page bilan 
+#### Niveau : 
+     But utilisateur
+#### Acteurs principaux :
+     Utilisateur 
+#### Parties prenantes et intérêts :
+     L'utilisateur peut consulter le bilan détaillé d'un nourriture
+#### Préconditions :
+     - L'utilisateur doit avoir ajouté la nourriture comme une consommation
+#### Garanties en cas de succès : 
+     Les macronutriments sont affichés pour la nourriture
+#### Cas nominal : 
+     1. L'utilisateur clique sur Nourriture 
+     2. L'utilisateur sélectionne un aliment qu'il a consommé
 
- 
 
 ## Maquettes
 ![accueil](https://i.imgur.com/BPjKJht.png)    
@@ -69,6 +92,10 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
 
 
 ## Liste des cas de tests
-     * Tester que l'aliment a été ajouter
-     * Tester que l'affichage de la page sommaire marche
-     * Tester que le calcul des macronutriments marche
+     * Tester que l'ajout d'un aliment fonctionne
+       - l'aliment est ajouté dans la base de données
+       - les macronutriments sont ajoutés dans la consommation totale de la journée
+       - l'aliment apparaît dans la liste du repas choisi 
+     * Tester que l'affichage de la page sommaire fonctionne
+     * Tester que le calcul des macronutriments fonctionne
+     * Tester que le bilan affiche les bonnes valeurs de macronutriments
