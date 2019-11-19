@@ -40,6 +40,8 @@ Voir la section [Unité de mesure du poids](https://github.com/strudelauxpommes/
 
 ## Maquettes
 
+![maquette](https://i.imgur.com/svQ4eCU.png "Maquette")
+
 ## Liste des cas de tests
 - Tester le cas d'utilisation nominal 
 - Tester le calcul de l'IMC
