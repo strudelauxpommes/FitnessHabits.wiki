@@ -10,7 +10,7 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
 
 ## Cas d'utilisations
 
-### Cas d'utilisation 1  : Ajouter nourriture 
+### 1 - Ajouter nourriture 
 #### Périmètre :  
      page d’accueil -> page sommaire -> page ajout nourriture 
 #### Niveau : 
@@ -36,7 +36,7 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
 
   
   
-### Cas d'utilisation 2 : Recherche nourriture
+### 2 - Recherche nourriture
 #### Périmètre : 
      page d’accueil -> page sommaire -> page ajout nourriture 
 #### Niveau : 
