@@ -1,7 +1,7 @@
 # Nourriture
 
 * **Clé** : ```food/date```
-* **Clé** : object JSON avec les consommations de la journée
+* Object JSON avec les consommations de la journée
 ```json
 {
 	"breakfast": [{
