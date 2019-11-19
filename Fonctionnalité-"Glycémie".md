@@ -4,7 +4,8 @@ Pour les outils et librairies, voir la section [Guide du développeur](https://g
 
 ## Exigences et besoins
 
-Date courrante (Équipe Océan) , Entrée Utilisateur
+- Date courrante (Équipe Océan) 
+- Entrée Utilisateur ( taux de glycémie)
 
 
 ## Dictionnaire des données 
