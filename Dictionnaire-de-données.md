@@ -6,10 +6,11 @@ Nous listons ici les sous-pages Wiki concernant le dictionnaire de données :
 
 [[Dictionnaire de données : Changement de date]]
 
-(Pour toutes les fonctionnalités, svp suivez le même gabarit)
-
 [[Dictionnaire de données : Breuvage]]
 
+
 [[Dictionnaire de données : X]]
+
+(Pour toutes les fonctionnalités, svp suivez le même gabarit)
 
 TODO : etc ...
