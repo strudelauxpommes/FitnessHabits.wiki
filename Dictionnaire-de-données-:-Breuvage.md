@@ -26,7 +26,7 @@
 * Un réel double
 
 ## Date de la consommation
-* Il est de type Date
+* Elle est de type Date
 
 ## Unité de Mesure
 * Une chaîne de caractère
