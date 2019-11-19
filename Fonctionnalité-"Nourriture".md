@@ -42,7 +42,7 @@ L'utilisateur doit être sur la page sommaire
 
 
 
-### Cas d'utilisation 2 
+### Cas d'utilisation 2 : Recherche nourriture
 #### Périmètre : 
 
 #### Niveau : 
@@ -68,56 +68,7 @@ L'utilisateur doit être sur la page sommaire
 #### Divers :
 
 
-### Cas d'utilisation 3 
-#### Périmètre : 
 
-#### Niveau : 
-
-#### Acteurs principaux :
-
-#### Parties prenantes et intérêts :
-
-#### Préconditions :
-
-#### Garanties en cas de succès : 
-
-#### Cas nominal : 
-
-#### Extensions :
-
-#### Spécifications particulières :
-
-#### Liste des variantes des données et des technologies :
-
-#### Fréquence d'occurence :
-
-#### Divers :
-
-
-### Cas d'utilisation 4 
-#### Périmètre : 
-
-#### Niveau : 
-
-#### Acteurs principaux :
-
-#### Parties prenantes et intérêts :
-
-#### Préconditions :
-
-#### Garanties en cas de succès : 
-
-#### Cas nominal : 
-
-#### Extensions :
-
-#### Spécifications particulières :
-
-#### Liste des variantes des données et des technologies :
-
-#### Fréquence d'occurence :
-
-#### Divers :
  
 
 ## Maquettes
