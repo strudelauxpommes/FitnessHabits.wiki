@@ -14,9 +14,9 @@ Voir la section {INSERT-LINK-HERE}
 #### Périmètre :  
       page d’accueil -> page sommaire -> page ajout nourriture 
 #### Niveau : 
-* But utilisateur
+     * But utilisateur
 #### Acteurs principaux : 
-* Utilisateur
+     * Utilisateur
 
 #### Parties prenantes et intérêts :  
 L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
