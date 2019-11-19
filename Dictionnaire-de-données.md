@@ -8,6 +8,7 @@ Nous listons ici les sous-pages Wiki concernant le dictionnaire de données :
 
 [[Dictionnaire de données : Breuvage]]
 
+[[Dictionnaire de données : Nourriture]]
 
 [[Dictionnaire de données : X]]
 
