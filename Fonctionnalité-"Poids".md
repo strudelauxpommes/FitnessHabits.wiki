@@ -46,7 +46,7 @@ Voir la section [Unité de mesure du poids](https://github.com/strudelauxpommes/
 
 ## Maquettes
 
-![maquette](https://i.imgur.com/svQ4eCU.png "Maquette")
+![maquette](https://i.imgur.com/nT0e7AA.png "Maquette")
 
 Dépot Github: https://github.com/by94/fhp 
 
