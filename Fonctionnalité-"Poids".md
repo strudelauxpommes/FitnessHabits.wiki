@@ -44,6 +44,8 @@ Voir la section [Unité de mesure du poids](https://github.com/strudelauxpommes/
 
 ![maquette](https://i.imgur.com/svQ4eCU.png "Maquette")
 
+Dépot Github: https://github.com/by94/fhp 
+
 ## Liste des cas de tests
 - Tester le cas d'utilisation nominal 
 - Tester le calcul de l'IMC
