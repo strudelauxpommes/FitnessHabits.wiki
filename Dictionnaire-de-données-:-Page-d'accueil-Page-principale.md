@@ -1,0 +1,1 @@
+De par sa nature, la page d'acceuil se nourrit des données des autres composantes de l'application. 
