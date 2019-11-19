@@ -12,13 +12,14 @@ Voir la section {INSERT-LINK-HERE}
 
 ### Cas d'utilisation 1  : Ajouter nourriture 
 #### Périmètre :  
-
+      page d’accueil -> page sommaire -> page ajout nourriture 
 #### Niveau : 
 
-#### Acteurs principaux : Utilisateur
+#### Acteurs principaux : 
+* Utilisateur
 
 #### Parties prenantes et intérêts :  
-
+     L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
 #### Préconditions : 
 
 #### Garanties en cas de succès : 
