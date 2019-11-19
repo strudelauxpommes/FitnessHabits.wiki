@@ -2,6 +2,15 @@
 
 * **Clé** : ```sleep/date```
 * **Clé** : object JSON contenant la liste des sommeils de la journée
+```json
+{
+    "start": "2016-11-23T23:00:00-05:00",
+    "end": "2016-11-24T07:00:00-05:00",
+    "numberOfAwakenings": 2,
+    "comment": "",
+    "mood": 1
+}
+```
 
 
 ## HEURE DE DÉBUT DE SOMMEIL
