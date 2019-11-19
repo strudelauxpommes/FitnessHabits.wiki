@@ -1,7 +1,7 @@
 # SOMMEIL
 
 * **Clé** : ```sleep/date```
-* **Valeur** : object JSON contenant la liste des sommeils de la journée
+* **Valeur** : array JSON contenant la liste des sommeils de la journée
 ```json
 [
     {
