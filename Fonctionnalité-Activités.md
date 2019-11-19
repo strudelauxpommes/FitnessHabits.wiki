@@ -1,0 +1,46 @@
+## Description
+La description détaillée de la fonctionnalité se retrouve dans sur la page "issues" dans la section "Activité sommaire" et dans la section "Activité détaillé":
+- https://github.com/strudelauxpommes/FitnessHabits/issues/6
+- https://github.com/strudelauxpommes/FitnessHabits/issues/7
+
+## Outils et librairies retenues
+
+Les outils et librairies sont dans la section [Guide du développeur](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur), section [Librairies & Dépendances](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur#librairies--dépendances)
+
+## Exigences et besoins
+
+- Entrée Utilisateur (Nom de l'activité, temps et intensité)
+- Date courrante (Équipe Océan) 
+
+
+
+## Dictionnaire des données 
+
+Le dictionnaire ded données se trouve à la page
+
+
+## Cas d'utilisations
+
+### Cas d'utilisation 1 : Entrer une nouvelle activité
+#### Périmètre : 
+
+#### Niveau : 
+
+#### Acteurs principaux :
+
+#### Parties prenantes et intérêts :
+
+#### Préconditions :
+
+#### Garanties en cas de succès : 
+
+#### Cas nominal : 
+
+
+
+## Maquettes
+
+
+
+
+## Liste des cas de tests
