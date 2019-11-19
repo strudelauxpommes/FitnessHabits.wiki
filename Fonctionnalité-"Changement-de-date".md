@@ -4,7 +4,10 @@ Pour les outils et librairies, voir la section [Guide du développeur](https://g
 ## Exigences et besoins
 
 ## Dictionnaire des données 
-Voir la section [Format de date](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-données-%3A-Schéma-général-et-paramètres-utilisateur#format-de-date) dans le [[Dictionnaire de données]]
+Voir la section [Format de date](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-données-%3A-Schéma-général-et-paramètres-utilisateur#format-de-date) dans le [Dictionnaire de données :  Schéma général et paramètres utilisateur](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Sch%C3%A9ma-g%C3%A9n%C3%A9ral-et-param%C3%A8tres-utilisateur)
+
+Voir la section [Changement de date](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-données-%3A-Changement-de-date) dans le [[Dictionnaire de données]]
+
  
 ## Contrainte
 La date ne peut jamais être dans le futur
