@@ -1,3 +1,8 @@
+## Description
+
+Pour une description détaillée de la fonctionnalité , visitez la page "issues" de la glycémie:
+https://github.com/strudelauxpommes/FitnessHabits/issues/69
+
 ## Outils et librairies retenues
 
 Pour les outils et librairies, voir la section [Guide du développeur](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur), section [Librairies & Dépendances](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur#librairies--dépendances)
