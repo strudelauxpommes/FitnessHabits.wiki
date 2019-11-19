@@ -11,6 +11,7 @@
 * Conservée 7 jours
 * Donnée entrée
 * Disponible dans la partie SOMMEIL SOMMAIRE et SOMMEIL DÉTAILLÉ
+* **Clé** : ```sleep/start```
 
 
 
@@ -23,6 +24,7 @@
 * Conservée 7 jours
 * Donnée entrée
 * Disponible dans la partie SOMMEIL SOMMAIRE et SOMMEIL DÉTAILLÉ
+* **Clé** : ```sleep/end```
 
 ## DURÉE TOTALE DU SOMMEIL DANS LA JOURNÉE
 
@@ -32,6 +34,7 @@
 * Conservée 7 jours
 * Donnée calculée
 * Disponible dans la partie SOMMEIL SOMMAIRE
+* **Clé** : ```sommeil/```
 
 
 ## NOMBRE DE RÉVEILS DANS UNE NUIT
@@ -41,6 +44,7 @@
 * Conservée 7 jours
 * Donnée entrée
 * Disponible dans la partie SOMMEIL SOMMAIRE et SOMMEIL DÉTAILLÉ
+* **Clé** : ```sleep/numberOfInteruptions```
 
 ## COMMENTAIRES SUR LE SOMMEIL
 
@@ -49,6 +53,7 @@
 * Conservée 7 jours
 * Donnée entrée
 * Disponible seulement dans la partie SOMMEIL DÉTAILLÉ
+* **Clé** : ```sleep/comment```
 
 
 ## DURÉE MOYENNE DU SOMMEIL DES 7 DERNIERS JOURS
@@ -59,6 +64,7 @@
 * Conservée 1 jour
 * Donnée calculée
 * Disponible dans la partie SOMMEIL SOMMAIRE et SOMMEIL DÉTAILLÉ
+* **Clé** : ```sleep/```
 
 
 ## HUMEUR AU RÉVEIL
@@ -68,3 +74,4 @@
 * Conservée 7 jours
 * Donnée entrée
 * Disponible dans la partie SOMMEIL SOMMAIRE et SOMMEIL DÉTAILLÉ
+* **Clé** : ```sleep/mood```
