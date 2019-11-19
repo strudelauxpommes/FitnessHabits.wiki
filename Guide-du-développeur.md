@@ -88,7 +88,7 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ```
 - Pour générer un couverture de tests:
     ```sh
-    $ npm test -- --coverage
+    $ npm test -- --coverage --watchAll=false
     ```
 > Un rapport sera généré dans le répertoire: coverage/lcov-report/index.html
 
