@@ -107,17 +107,20 @@ Liens pour visualiser nos deux pages:
 - [Collection.js]: librairie offrant une grande variété de structures de données. 
 - [Ajv] : librairie pour valider nos différents JSON object
 
+## Breuvage
+
+Liens pour visualiser nos deux pages:
+
+| url | Description |
+| ------------- | ------------- |
+|/breuvage-summary | page de saisie des données |
+| /breuvage-detail | page pour afficher la liste des breuvages détaillés |
+
+#### Librairies & Dépendances
+
 
 ## Références
-- [Ionic]
-- [Android Studio]
-- [Capacitor]
-- [configurations de Capacitor]
-- Comment ajouter un [nouvel appareil virtuel] dans [Android Studio]
-- Article [watcher limit]
-- Article [Don’t Use `sudo` with `npm`]
-- [Json schema Homepage]
-- A comprehensive online book: [JSON online book] + [JSON schema online tool]
+
 
 [Java JDK]: https://www.oracle.com/technetwork/java/javase/downloads/index.html
 [Ionic]: https://ionicframework.com/docs/installation/cli/
