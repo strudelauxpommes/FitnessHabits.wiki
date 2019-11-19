@@ -57,7 +57,7 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ```sh
     $ npx cap update
     ```
-- Lors de la première fois, générez le dossier **android** avec `npx cap add android`
+- Lors de la première fois, générez le dossier **android** avec `npx cap add android` (après compilation)
 - Si vous voulez **mettre à jour** le dossier android, suite à des **modifications**, lancez la commande `npx cap sync` pour mettre à jour votre build.
 - Lancez la simulation avec `npx cap open android`. [Android Studio] se lancera et configurera automatiquement le projet android.
 - Pour gagner du temps, `npx ionic cap run android` permet de mettre à jour le build et d'ouvrir AndroidStudio.
