@@ -14,18 +14,22 @@ Voir la section {INSERT-LINK-HERE}
 #### Périmètre :  
       page d’accueil -> page sommaire -> page ajout nourriture 
 #### Niveau : 
-
+* But utilisateur
 #### Acteurs principaux : 
 * Utilisateur
 
 #### Parties prenantes et intérêts :  
      L'utilisateur veut ajouter  la nourriture qu'il vient de consommer
 #### Préconditions : 
-
+      L'utilisateur doit être sur la page sommaire 
 #### Garanties en cas de succès : 
-
+    * La nourriture doit être enregistré dans la base donnée 
+    * La nourriture doit apparaître dans la page sommaire
 #### Cas nominal : 
-
+1- L'utilisateur clique sur Nourriture 
+2- L'utilisateur clique sur le repas de la journée qu'il vient de manger 
+3- L'utilisateur ajoute le nom de la nourriture 
+4- L'utilisateur remplit les cases suivantes : taille de la portion ,quantité de portion , quantité de glucide ,quantité de protéine ,  quantité de lipide 
 #### Extensions :
 
 #### Spécifications particulières :
@@ -122,4 +126,6 @@ Voir la section {INSERT-LINK-HERE}
 
 
 ## Liste des cas de tests
-
+* Tester que l'aliment a été ajouter
+* Tester que l'affichage de la page sommaire marche
+* Tester que le calcul des macronutriments marche
