@@ -42,6 +42,10 @@ La date ne peut jamais être plus de 3 mois en arrière hors importation
 </details> 
  
 ## Maquettes
+![Maquette1-1](https://i.imgur.com/xaQwboA.jpg)
+![Maquette1-2](https://i.imgur.com/lu7pJ06.jpg)
+![Maquette1-3](https://i.imgur.com/i2H5qga.jpg)
+![Maquette1-4](https://i.imgur.com/vX1NRsx.jpg)
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation 1
