@@ -37,28 +37,23 @@ Plusieurs fois par jour, à chaque fois que l'utilisateur mange.
 
 ### Cas d'utilisation 2 : Recherche nourriture
 #### Périmètre : 
-
+     page d’accueil -> page sommaire -> page ajout nourriture 
 #### Niveau : 
-
+      But utilisateur
 #### Acteurs principaux :
-
+     Utilisateur 
 #### Parties prenantes et intérêts :
-
+     La nourriture existe déjà et l'utilisateur n'aura pas besoin de remplir tous les champs 
 #### Préconditions :
-
+L'utilisateur doit être sur la page sommaire 
 #### Garanties en cas de succès : 
-
+Les champs sont automatiquement remplis pour la nourriture entré
 #### Cas nominal : 
-
-#### Extensions :
-
-#### Spécifications particulières :
-
-#### Liste des variantes des données et des technologies :
-
-#### Fréquence d'occurence :
-
-#### Divers :
+1. L'utilisateur clique sur Nourriture 
+2. L'utilisateur clique sur le repas de la journée qu'il vient de manger 
+3. L'utilisateur ajoute le nom de la nourriture 
+4. L'utilisateur clique sur la nourriture qui s'affiche
+5. L'utilisateur ajoute la quantité de portion consommé
 
 
 
