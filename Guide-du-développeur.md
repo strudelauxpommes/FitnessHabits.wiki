@@ -90,6 +90,11 @@ Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configuratio
     ```sh
     $ npm test -- --coverage --watchAll=false
     ```
+En cas de bug cette commande peut être utilisée:
+    ```sh
+    $ npm test -- --coverage --watchAll=false
+    ```
+
 > Un rapport sera généré dans le répertoire: coverage/lcov-report/index.html
 
 ## Sommeil
