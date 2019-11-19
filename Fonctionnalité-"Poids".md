@@ -1,3 +1,6 @@
+## Description
+Pour une description détaillée de la fonctionnalité , visitez la page "issues" du poids : https://github.com/strudelauxpommes/FitnessHabits/issues/21
+
 ## Outils et librairies retenues
 
 Pour les outils et librairies, voir la section [Guide du développeur](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur), section [Librairies & Dépendances](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur#librairies--dépendances)
@@ -13,6 +16,7 @@ Pour les outils et librairies, voir la section [Guide du développeur](https://g
 ## Dictionnaire des données 
 
 Voir la section [Unité de mesure du poids](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Sch%C3%A9ma-g%C3%A9n%C3%A9ral-et-param%C3%A8tres-utilisateur#unit%C3%A9-de-mesure-du-poids) dans le [[Dictionnaire de données]] 
+
 
 
 ## Cas d'utilisations
