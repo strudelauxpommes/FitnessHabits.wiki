@@ -12,6 +12,8 @@ Nous listons ici les sous-pages Wiki concernant le dictionnaire de données :
 
 [[Dictionnaire de données : X]]
 
+[[Dictionnaire de données : Page d'accueil/Page principale]]
+
 (Pour toutes les fonctionnalités, svp suivez le même gabarit)
 
 TODO : etc ...
