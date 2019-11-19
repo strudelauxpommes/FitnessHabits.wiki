@@ -137,7 +137,7 @@ Voir la page [[Interface Dal]] pour son utilisation
 * À enregistrer dans la base de données (Requis)
 * **Clé** : ```preferences/langue```
 
-### Liste de repas
+### Liste de catégories de repas
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
 * Liste de format texte (String)
 * Le **déjeuner**, la **collation AM**, le **dîner**, la **collation PM**, le **souper** et la **collation du soir** sont inclus dans la liste par défaut
