@@ -1,5 +1,5 @@
 ## Description
-La description détaillée de la fonctionnalité se retrouve dans sur la page "issues" dans la section "Activité sommaire" et dans la section "Activité détaillé":
+La description détaillée de la fonctionnalité se retrouve sur la page "issues" dans la section "Activités (Section Sommaire)" et dans la section "Activités (Section Détaillée)":
 - https://github.com/strudelauxpommes/FitnessHabits/issues/6
 - https://github.com/strudelauxpommes/FitnessHabits/issues/7
 
@@ -9,19 +9,17 @@ Les outils et librairies sont dans la section [Guide du développeur](https://gi
 
 ## Exigences et besoins
 
-- Entrée Utilisateur (Nom de l'activité, temps et intensité)
-- Date courrante (Équipe Océan) 
-
-
+- Entrée utilisateur (Nom de l'activité, temps et intensité)
+- Date courante (Équipe Océan)
 
 ## Dictionnaire des données 
 
 Le dictionnaire des données se trouve à la page #TODO
 
-
 ## Cas d'utilisations
 
 ### Cas d'utilisation 1 : Entrer une nouvelle activité
+
 #### Périmètre : 
 
 #### Niveau : 
@@ -36,11 +34,6 @@ Le dictionnaire des données se trouve à la page #TODO
 
 #### Cas nominal : 
 
-
-
 ## Maquettes
-
-
-
 
 ## Liste des cas de tests
