@@ -16,4 +16,4 @@ Nous listons ici les sous-pages Wiki concernant le dictionnaire de données :
 
 (Pour toutes les fonctionnalités, svp suivez le même gabarit)
 
-TODO : etc ...
+TODO : Condenser chaque partie ci-haut dans un seul dictionnaire pour l'application.
