@@ -45,10 +45,10 @@ Zéro à quelques fois durant l'utilisation de l'application.
 #### Divers :  
 Aucun.
 ## Maquettes
-![cover](https://imgur.com/8lX9Yk4)
-![purge_0](https://imgur.com/XdJyyKa)
-![purge_2](https://imgur.com/GjZUxA8)
-![purge_3](https://imgur.com/HVdwLOG)
+![cover](https://drive.google.com/uc?export=view&id=1jVWI4jzjhu9VHyN3_LX4Sqb4qMXuoVsC)
+![purge_0](https://drive.google.com/uc?export=view&id=1MZZJeo1WCbHmpXOjQ_tgIhIKc6rh_9uZ)
+![purge_2](https://drive.google.com/uc?export=view&id=1pJ0LrogrY68PLS9Q7oSqnkDfQpIVEqlp)
+![purge_3](https://drive.google.com/uc?export=view&id=1Oz8YA2zJ6OVczlqkV0fgP2Cqwpjgl6r4)
 ![purge_3_1](https://drive.google.com/uc?export=view&id=1fJ-8PJUwp7UX-w3qd5fTIvbmAEZSdGDC)
 
 
