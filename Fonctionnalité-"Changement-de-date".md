@@ -33,7 +33,7 @@ La date ne peut jamais être plus de 3 mois en arrière hors importation
 #### Cas nominal :
 - L'utilisateur clique sur la date
 - L'utilisateur choisie une date antérieur dans une limite de trois mois
-- L'utilisateur clique sur "Enter", le calendrier disparaît , la date est validée, un indicateur apparaît pour signaler que nous ne sommes pas à la date du jour.
+- L'utilisateur clique sur "Enter", le sélecteur de date disparaît , la date est validée, un indicateur apparaît pour signaler que nous ne sommes pas à la date du jour.
 #### Extensions : 
 - Aucune
 #### Fréquence d’occurrence :
