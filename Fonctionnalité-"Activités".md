@@ -133,12 +133,16 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 ## Liste des cas de tests
 *  Tester le cas nominal du Cas d'utilisation 1 
+
     Verifier que les données rentrées par l'utilisateur sont recueillies par l'application
 *  Tester le cas nominal du Cas d'utilisation 2
+
    Verifier que les nouvelles données correspondent à celles entrées par l'utilisateur
 *  Tester le cas nominal du Cas d'utilisation 3
+
    Verifier que les l'activité ajoutée se retrouve dans la nouvelle liste d'activité 
 *  Tester le cas nominal du Cas d'utilisation 4
+
    Verifier que l'activité est identifiée comme favori
    S'assurer qu'on ne dépasse pas le nombre maximal d'activités favorites autorisée
 
