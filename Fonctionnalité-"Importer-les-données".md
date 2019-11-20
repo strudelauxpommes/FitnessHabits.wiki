@@ -47,14 +47,14 @@ Quelques fois par année.
 Aucun.
 ## Maquettes
 ![cover](https://drive.google.com/uc?export=view&id=1jVWI4jzjhu9VHyN3_LX4Sqb4qMXuoVsC)
-![import_0](https://drive.google.com/open?id=11dJ1e7-WQiAK9PfVV-wUCUNcXaFV_uAQ)
-![import_1](https://drive.google.com/open?id=1nOxrf4TO-T3ZZubZTkPfWc9hCpYKv97u)
-![import_2](https://drive.google.com/open?id=1jUI-xHLQeGMIBFhYgVhoWWCavdVxnnEc)
-![import_3](https://drive.google.com/open?id=1fHfqekVO98PWfxOS2Q5aRfIN4acXthlE)
-![import_4](https://drive.google.com/open?id=1Ohw9QfZm_8L8x8Jr1uf_dwiDlGqedIpz)
-![import_4_erreur](https://drive.google.com/open?id=1-P_ifk0isWshJf_IyApjQmioB-LnC-V3)
-![import_5](https://drive.google.com/open?id=16nAIEzoYd-yF4OSZQXXiem4wb3PMO0HK)
-![import_6](https://drive.google.com/open?id=1Z7W7kt9te9QkrI8rVMhPCEj4zlUl25Pv)
+![import_0](https://drive.google.com/uc?export=view&id=11dJ1e7-WQiAK9PfVV-wUCUNcXaFV_uAQ)
+![import_1](https://drive.google.com/uc?export=view&id=1nOxrf4TO-T3ZZubZTkPfWc9hCpYKv97u)
+![import_2](https://drive.google.com/uc?export=view&id=1jUI-xHLQeGMIBFhYgVhoWWCavdVxnnEc)
+![import_3](https://drive.google.com/uc?export=view&id=1fHfqekVO98PWfxOS2Q5aRfIN4acXthlE)
+![import_4](https://drive.google.com/uc?export=view&id=1Ohw9QfZm_8L8x8Jr1uf_dwiDlGqedIpz)
+![import_4_erreur](https://drive.google.com/uc?export=view&id=1-P_ifk0isWshJf_IyApjQmioB-LnC-V3)
+![import_5](https://drive.google.com/uc?export=view&id=16nAIEzoYd-yF4OSZQXXiem4wb3PMO0HK)
+![import_6](https://drive.google.com/uc?export=view&id=1Z7W7kt9te9QkrI8rVMhPCEj4zlUl25Pv)
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation (cas nominal et extensions) d'importation d'un fichier.
