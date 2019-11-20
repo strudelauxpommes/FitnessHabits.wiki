@@ -129,8 +129,17 @@ Liens pour visualiser nos deux pages:
 | /food-add | page pour saisir une nouvelle consommation d'aliment |
 | /food-summary | page pour afficher la liste des aliments consommées pour une journée |
 
-#### Librairies & Dépendances
-- Aucun pour le moment
+
+## Page d'accueil
+
+Liens pour visualiser nos pages:
+
+| url | Description |
+| ------------- | ------------- |
+| /home | page principale de l'application |
+
+## Librairies & Dépendances
+[i18n-react](https://www.npmjs.com/package/i18n-react)
 
 ## Références
 
