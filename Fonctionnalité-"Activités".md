@@ -40,7 +40,7 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Garanties en cas de succès :
 
-* Les données d'activités sont rentrées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont modifiés
+* Les données de l'activité sont rentrées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont modifiés
 
 #### Cas nominal : 
 
@@ -107,16 +107,16 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Garanties en cas de succès :
 
-* Les données de l'activité sont ajoutées dans l'application et le total de l'effort d'entrainement de la journée est modifié
+* Les données de l'activité sont ajoutées dans l'application
 
 #### Cas nominal :
 
 1. L'utilisateur clique sur la section Activités
 2. L'utilisateur clique sur '+'
 3. L'utilisateur entre le nom de l'activité
-3. L'utilisateur modifie la durée de l'activité 
-5. L'utilisateur modifie l'intensité de l'activité 
-6. L'utilisateur modifie le commentaire 
+3. L'utilisateur modifie la durée par défaut de l'activité
+5. L'utilisateur modifie l'intensité par défaut de l'activité 
+6. L'utilisateur modifie le commentaire par défaut de l'activité
 7. L'utilisateur valide
 
 ### Cas d'utilisation 4 : Ajouter une activité en favori
