@@ -76,7 +76,7 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Divers :
 - Aucun  
 
-### Cas d'utilisation 3 : Choisir ses catégories de repas
+### Cas d'utilisation 3 : Choisir ses catégories de repas et ses humeurs
 #### Périmètre : 
 - La configuration des paramètres, section préférence.
 #### Niveau : 
@@ -92,11 +92,15 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
 #### Cas nominal : 
 1. L'utilisateur clique sur l'onglet **Paramètres**.
 2. L'utilisateur clique sur l'onglet **Préférences**.
-3. L'utilisateur ajoute une catégorie de repas.
-4. L'utilisateur quitte la page de modification des préférences.
+3. L'utilisateur ajoute une catégorie de repas à la liste.
+4. L'utilisateur ajoute une humeur à la liste.
+5. L'utilisateur quitte la page de modification des préférences.
 #### Extensions :
-3.a L'utilisateur modifie une catégorie de repas.
-3.b L'utilisateur supprime une catégorie de repas.
+3.a L'utilisateur modifie une catégorie de repas dans la liste.  
+3.b L'utilisateur supprime une catégorie de repas de la liste.  
+
+4.a L'utilisateur modifie une humeur dans la liste.    
+4.b L'utilisateur supprime une humeur de la liste.  
 #### Spécifications particulières :
 - Les changements sont enregistrés automatiquement.
 #### Liste des variantes des données et des technologies :
@@ -148,7 +152,11 @@ Voir la section [1-Paramètres](https://github.com/strudelauxpommes/FitnessHabit
    - Boutons fonctionnels
    - L'entrée du clavier
 - Tester que les informations sont enregistrées automatiquement.
-- Tester la liste des repas : 
+- Tester la liste des catégories repas : 
    - Ajouter une catégorie de repas
    - Supprimer une catégorie de repas
    - Modifier une catégorie de repas
+- Tester la liste des humeurs
+   - Ajouter une humeur
+   - Supprimer une humeur
+   - Modifier une humeur
