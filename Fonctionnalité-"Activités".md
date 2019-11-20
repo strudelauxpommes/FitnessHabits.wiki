@@ -12,7 +12,7 @@ Les outils et librairies sont dans la section [Guide du développeur](https://gi
 - Entrée utilisateur (Nom de l'activité, temps et intensité)
 - Date courante (Équipe Océan)
 
-## Dictionnaire des données 
+## Dictionnaire des données
 
 Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Activit%C3%A9s) dans le [[Dictionnaire de données]].
 
@@ -36,13 +36,13 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Préconditions :
 
-* L'application est lancée 
+* L'application est lancée
 
 #### Garanties en cas de succès :
 
 * Les données de l'activité réalisée sont rentrées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont mis à jour
 
-#### Cas nominal : 
+#### Cas nominal :
 
 1. L'utilisateur clique sur la section Activités
 2. L'utilisateur clique sur le '+'
@@ -70,7 +70,7 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Préconditions :
 
-* L'application est lancée 
+* L'application est lancée
 
 #### Garanties en cas de succès :
 
@@ -81,11 +81,11 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 1. L'utilisateur clique sur la section Activités
 2. L'utilisateur effectue un appui long sur une activié
 3. L'utilisateur modifie la durée de l'activité
-5. L'utilisateur modifie l'intensité de l'activité 
-6. L'utilisateur modifie le commentaire 
+5. L'utilisateur modifie l'intensité de l'activité
+6. L'utilisateur modifie le commentaire
 7. L'utilisateur valide
 
-### Cas d'utilisation 3 : Ajouter une nouvelle activité 
+### Cas d'utilisation 3 : Ajouter une nouvelle activité à la liste d'activités
 
 #### Périmètre :
 
@@ -103,7 +103,7 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Préconditions :
 
-* L'application est lancée 
+* L'application est lancée
 
 #### Garanties en cas de succès :
 
@@ -115,7 +115,7 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 2. L'utilisateur clique sur '+'
 3. L'utilisateur entre le nom de l'activité
 3. L'utilisateur modifie la durée par défaut de l'activité
-5. L'utilisateur modifie l'intensité par défaut de l'activité 
+5. L'utilisateur modifie l'intensité par défaut de l'activité
 6. L'utilisateur modifie le commentaire par défaut de l'activité
 7. L'utilisateur valide
 
@@ -137,7 +137,7 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Préconditions :
 
-* L'application est lancée 
+* L'application est lancée
 
 #### Garanties en cas de succès :
 
