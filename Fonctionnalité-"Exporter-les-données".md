@@ -2,7 +2,45 @@
 Pour les outils et librairies, voir la section [Guide du développeur](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur), section [Librairies & Dépendances](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur#librairies--dépendances)
 
 ## Exigences et besoins
-Avoir les données modélisées selon [[Dictionnaire de données]] (voir la section [0-DAL](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Sch%C3%A9ma-g%C3%A9n%C3%A9ral-et-param%C3%A8tres-utilisateur#0---dal-data-access-layer))
+- Avoir les données modélisées selon [[Dictionnaire de données]] (voir la section [0-DAL](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Sch%C3%A9ma-g%C3%A9n%C3%A9ral-et-param%C3%A8tres-utilisateur#0---dal-data-access-layer))
+- Avoir le [format CSV]() permettant l'exploitation viable des données dans un chiffrier ou une application tierce.
+
+### Format de sortie CSV
+Le fichier d'export CSV devra comprendre un certain nombre de colonnes résumant les différentes catégories de l'Application. Chaque ligne correspondra à une date de jour. Comme colonnes, nous avons à chaque jour :
+
+Sommeil:
+- **Sommeil Total** : total des périodes de sommeil
+- **Sommeil Début** : la date(heure) de début de la toute première période de sommeil
+- **Sommeil Fin** : la date(heure) de fin de la toute dernière période de sommeil
+- **Sommeil Nombre d'interruptions**: le nombre interruptions de sommeil pendant la période totale
+
+Nourriture: (les colonnes des repas doivent **tenir compte de la liste des repas** fournie par `preferences/listeRepas`)
+- **Déjeuner** : agréger les macronutriments (protéines, lipides, glucides, fibres)
+- **Collation AM** : (idem)
+- **Dîner** : (idem)
+- **Collation PM** : (idem)
+- **Souper** : (idem)
+- **Collation du soir** : (idem)
+- **Total** : total des macronutriments pour le jour
+
+Activités physiques: 
+- Une seule colonne **Activités Physiques** dont le contenu est la concaténation de de description d'activité
+    * Une description d'activité comprend : intitulé de l'activité, sa durée et son intensité
+
+Breuvages:
+- **Breuvages Total** : quantité/volume total de tous les breuvages consommés par jour
+- **Breuvages Commentaires** : commentaire ou description sur la consommation des breuvages
+
+Alcool:
+- TODO
+
+Glycémie:
+- TODO
+
+Poids:
+- TODO
+
+ 
 
 ## Dictionnaire des données 
 Cette fonctionnalité s’appuiera sur tous les dictionnaires de données listés dans [[Dictionnaire de données]].
