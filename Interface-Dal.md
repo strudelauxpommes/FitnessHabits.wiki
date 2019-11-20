@@ -6,7 +6,7 @@ L'interface et son implémentation sont en cours d'évolution, cependant ceci vo
 ---
 
 ## Documentation
-voir la documentation de la classe [`Dal.ts`](https://github.com/jeansalama/FitnessHabits/blob/feature/import-export/ionic/src/dal/Dal.ts)
+voir la documentation de la classe [`Dal.ts`](https://github.com/strudelauxpommes/FitnessHabits/blob/master/ionic/src/dal/Dal.ts)
 
 ## Exemples d'utilisation
-Voir les tests unitaires [`DalImpl.test.ts`](https://github.com/jeansalama/FitnessHabits/blob/feature/import-export/ionic/src/dal/DalImpl.test.ts) comme illustration d'utilisation.
+Voir les tests unitaires [`DalImpl.test.ts`](https://github.com/strudelauxpommes/FitnessHabits/blob/master/ionic/src/dal/DalImpl.test.ts) comme illustration d'utilisation.
