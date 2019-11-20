@@ -14,32 +14,38 @@ Les valeurs acceptent toutes les valeurs de  [JSON](https://json.org/) à l'excl
 Chaque clé doit contenir un espace de nom pour assurer l'unicité des noms. Les noms dépendent de chaque équipe, mais elles devraient suivre la convention suivante : `nom du module/nom pertinent pour la valeur`. Par exemple, les clés pour entreposer le nom et l'age de l'utilisateur sont `profil/nom` et `profil/age` respectivement.
 
 
-#### Objets imbriqués
+### Objets imbriqués et exemple de persistance
 
-Dans la section précédente, les valeurs imbriquées ne sont pas autorisées dans la valeur. Toutefois, les clés peuvent ajouter des suffixes et imiter le comportement des objets imbriqués. Par exemple, `food/strudel/calorie` et `food/strudel/quantité`.
-
-    Cette décision fut prise pour limiter la connaissance entre le DAL et la fonction d'exportation.
+Dans la section précédente, les valeurs imbriquées (objets) ne sont pas autorisées telles quelles dans la valeur. Toutefois, leur représentation en chaîne de caractères est autorisée (`JSON.stringfy(myObject)`).
 
 Par exemple, la clé-valeur (la liste des repas devrait être prise des paramètres, ici ce n'est qu'un exemple) :
 ```
-"Repas/lipides":    {
-                        "unite" : "g"
-                        "matin": 30
-                        "midi":40
-                        "souper":20
-                        "soir":0
+let key1 : string = "Repas/dejeuner"
+let value1 : Repas =    {
+                        "lipides": 30
+                        "glucides":40
+                        "protéines":20
+                        "fibres":0
                     }
+
+let key2 : string = "Repas/collation-am"
+let value2 : Repas =  {
+                        "lipides": 10
+                        "glucides":0
+                        "protéines":20
+                        "fibres":0
+                    }
+
 ```
-Devrait se décomposer en plusieurs clés-valeurs :
+
+Pourront se faire persister via `Dal` à la date active (par exemple "2019-11-23")
 ```
-"Repas/lipides/unite":  "g"
-"Repas/lipides/matin":  30
-"Repas/lipides/midi":  40
-"Repas/lipides/souper":  20
-"Repas/lipides/soir":  0
+setValueByDate( key1,JSON.stringfy(value1), new Date("2019-11-23") )
+setValueByDate( key2,JSON.stringfy(value2), new Date("2019-11-23") )
 ```
+
 ### Interface Dal
-Voir la page [[Interface Dal]] pour son utilisation
+Voir la page [[Interface Dal]] pour plus d'exemples d'utilisation
 
 ## 1 - Paramètres
 
