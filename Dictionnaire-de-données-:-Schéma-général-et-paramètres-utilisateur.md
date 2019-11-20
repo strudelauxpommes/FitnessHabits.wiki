@@ -126,6 +126,14 @@ Voir la page [[Interface Dal]] pour plus d'exemples d'utilisation
 * À enregistrer dans la base de données (Requis)
 * **Clé** : ```preferences/uniteAlcool```
 
+### Nombre de consommation d'alcool de l'incrémentation
+* À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
+* 1.0 par défaut
+* Format décimal (double)
+* Choix possibles: **1.0** ou **0.5**
+* À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/quantiteIncrementAlcool```
+
 ### Format de date
 * À aller chercher dans la base de données de l’application **OU** entré par l’utilisateur
 * Format texte (String)
