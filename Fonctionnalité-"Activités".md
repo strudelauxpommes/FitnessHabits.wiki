@@ -14,7 +14,7 @@ Les outils et librairies sont dans la section [Guide du développeur](https://gi
 
 ## Dictionnaire des données 
 
-Le dictionnaire des données se trouve à la page #TODO
+Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Activit%C3%A9s) dans le [[Dictionnaire de données]].
 
 ## Cas d'utilisations
 
