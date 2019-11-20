@@ -32,7 +32,7 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Parties prenantes et intérêts :
 
-* L'utilisateur souhaite ajouter une activité
+* L'utilisateur souhaite ajouter une activité realisée au courant de la journée active
 
 #### Préconditions :
 
@@ -40,7 +40,7 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Garanties en cas de succès :
 
-* Les données de l'activité sont rentrées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont modifiés
+* Les données de l'activité réalisée sont rentrées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont mis à jour
 
 #### Cas nominal : 
 
@@ -74,7 +74,7 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 #### Garanties en cas de succès :
 
-* Les données de l'activité sont modifiées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont modifiés
+* Les données de l'activité sont modifiées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont mis à jour
 
 #### Cas nominal :
 
