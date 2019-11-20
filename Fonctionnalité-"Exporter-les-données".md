@@ -49,6 +49,10 @@ Zéro à quelques fois par semaine
 Aucun.
 
 ## Maquettes
+![cover](https://drive.google.com/uc?export=view&id=1jVWI4jzjhu9VHyN3_LX4Sqb4qMXuoVsC)
+![export_0](https://drive.google.com/uc?export=view&id=1FD4Ni2Wd_50QfwFAfuGyk5d2Ifj1P61i)
+![export_1](https://drive.google.com/uc?export=view&id=1UqS5DGwvrm_J75mHpFFeuFljrnWdvr1x)
+![export_2](https://drive.google.com/uc?export=view&id=1sUBTUKm6AuwbhNl87mqc7-TryG1ejJ_5)
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation (cas nominal et extensions) d'exportation d'un fichier.
