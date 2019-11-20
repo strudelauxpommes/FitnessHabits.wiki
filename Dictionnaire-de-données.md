@@ -10,6 +10,8 @@ Nous listons ici les sous-pages Wiki concernant le dictionnaire de données :
 
 [[Dictionnaire de données : Nourriture]]
 
+[[Dictionnaire de données : Alcool]]
+
 [[Dictionnaire de données : X]]
 
 [[Dictionnaire de données : Page d'accueil/Page principale]]
