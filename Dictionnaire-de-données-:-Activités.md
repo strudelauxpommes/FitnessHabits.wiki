@@ -8,7 +8,7 @@
 * Un nombre entier (Integer).
 * Une valeur plus grande ou égale à 1 (en minutes).
 
-## Intensité de l'activité.
+## Intensité de l'activité
 * Un nombre entier (Integer).
 * Une valeur entre 0 et 10.
 
@@ -25,8 +25,8 @@
 ```
 {
     "nom": "Jogging",
-    "duréeActivité": 30,
-    "intensitéActivité": 5,
+    "durée": 30,
+    "intensité": 5,
     "commentaires": "Ralentissement en fin de parcours",
     "date": {
          "année": 2019,
