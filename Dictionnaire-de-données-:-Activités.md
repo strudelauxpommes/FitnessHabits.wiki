@@ -27,7 +27,7 @@
     "nom": "Jogging",
     "duréeActivité": 30,
     "intensitéActivité": 5,
-    "Commentaires": "Ralentissement en fin de parcours",
+    "commentaires": "Ralentissement en fin de parcours",
     "date": {
          "année": 2019,
          "mois": 8,
