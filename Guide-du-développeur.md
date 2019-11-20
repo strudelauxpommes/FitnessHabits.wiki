@@ -39,6 +39,15 @@ Plus d'infos: [npm install]
 	`npx ionic start fitnessHabits tabs --type=react --capacitor`  
 	(tabs est un type d'app avec une toolbar en bas, peut être remplacé par autre chose)  
 	Capacitor peut être ajouté par la suite avec ```npx ionic integrations enable capacitor```
+### Exemple pour Windows : 
+- Installer Nodejs :  
+	Téléchargement depuis le lien https://nodejs.org/fr/ 
+	(il est recommandé de choisir la version LTS pour assurer la meilleure compatibilité.)  
+** Assurez-vous de lancer Node.js afin de lancer correctement les commandes suivantes depuis l'invite de commandes de windows **
+- Installer Ionic CLI : 
+	`npm install ionic` 
+- Créer le projet Ionic avec React : 
+	`npx ionic start fitnessHabits blank --type=react --capacitor`
 
 ## Lancement
 - L'application peut être simulée avec [Android Studio]. Pour cela, il faudra configurer au préalable [Capacitor]. Dans le fichier `ionic/capacitor.config.json`, ajoutez la configuration suivante :
