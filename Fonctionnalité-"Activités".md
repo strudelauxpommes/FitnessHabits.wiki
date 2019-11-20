@@ -144,5 +144,6 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 *  Tester le cas nominal du Cas d'utilisation 4
 
    Verifier que l'activité est identifiée comme favori
+
    S'assurer qu'on ne dépasse pas le nombre maximal d'activités favorites autorisée
 
