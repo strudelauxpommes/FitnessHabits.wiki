@@ -16,7 +16,7 @@ Les cas d'utilisation sont disponibles sur les **issues** suivants:
 Alcool Sommaire :
 
 Alcool Détaillé :
-![Maquette Alcool détaillé](https://imgur.com/HrGaKQB)
+![Maquette Alcool détaillé](https://ibb.co/4fCN7j9)
 
 
 ## Liste des cas de tests
