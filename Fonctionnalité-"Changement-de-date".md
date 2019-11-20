@@ -42,8 +42,8 @@ La date ne peut jamais être plus de 3 mois en arrière hors importation
 </details> 
  
 ## Maquettes
-<img src="https://i.imgur.com/v5kfigS.png" alt="screen1" width="285" height="601" border="5">
-<img src="https://i.imgur.com/IV5mDEh.png" alt="screen1" width="285" height="601" border="5"> <br />
+<img src="https://i.imgur.com/CVW8dAm.png" alt="screen1" width="285" height="601" border="5">
+<img src="https://i.imgur.com/3bDZG0l.png" alt="screen1" width="285" height="601" border="5"> <br />
 <img src="https://i.imgur.com/ykcuxH6.png" alt="screen1" width="285" height="601" border="5">
 <img src="https://i.imgur.com/EZWVzhu.png" alt="screen1" width="285" height="601" border="5">
 
