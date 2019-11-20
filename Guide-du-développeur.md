@@ -62,6 +62,10 @@ Plus d'infos: [npm install]
 Pour les utilisateurs **Windows**, veuillez suivre le lien sur les [configurations de Capacitor]
 
 ---
+## Utilisation de Capacitor 
+Capacitor permet de regrouper l'application Web créé en HTML, CSS et JavaScript/typeScript dans des applications natives qui fonctionnent sous Android et iOS, des applications Desktop.
+- Pour ajouter une plate-forme native à votre projet ionique : `ionic capacitor add <platform>`, Par exemple pour ajouter ios `ionic capacitor add ios`
+
 - Mettez à jour les *plugins* de Capacitor : 
     ```sh
     $ npx cap update
