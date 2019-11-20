@@ -49,7 +49,7 @@ Aucun.
 ![purge_0](https://drive.google.com/open?id=1MZZJeo1WCbHmpXOjQ_tgIhIKc6rh_9uZ)
 ![purge_2](https://drive.google.com/open?id=1pJ0LrogrY68PLS9Q7oSqnkDfQpIVEqlp)
 ![purge_3](https://drive.google.com/open?id=1Oz8YA2zJ6OVczlqkV0fgP2Cqwpjgl6r4)
-![purge_4](https://drive.google.com/open?id=1fJ-8PJUwp7UX-w3qd5fTIvbmAEZSdGDC)
+![purge_3_1.png](https://drive.google.com/open?id=1fJ-8PJUwp7UX-w3qd5fTIvbmAEZSdGDC)
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation (cas nominal et extensions) de suppression des données.
