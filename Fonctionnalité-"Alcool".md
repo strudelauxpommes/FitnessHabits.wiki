@@ -13,6 +13,8 @@ Les cas d'utilisation sont disponibles sur les **issues** suivants:
 - [2- Alcool détaillé](https://github.com/strudelauxpommes/FitnessHabits/issues/11#issue-272340082)
 
 ## Maquettes
+![Maquette Alcool détaillé](https://imgur.com/a/uKbDMNI)
+
 
 ## Liste des cas de tests
 
