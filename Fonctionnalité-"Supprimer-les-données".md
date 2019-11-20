@@ -2,7 +2,7 @@
 Pour les outils et librairies, voir la section [Guide du développeur](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur), section [Librairies & Dépendances](https://github.com/strudelauxpommes/FitnessHabits/wiki/Guide-du-développeur#librairies--dépendances)
 
 ## Exigences et besoins
-Avoir les données modélisées selon [[Dictionnaire de données]] (voir la section [0-DAL](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Sch%C3%A9ma-g%C3%A9n%C3%A9ral-et-param%C3%A8tres-utilisateur#0---dal-data-access-layer))
+Aucune.
 
 ## Dictionnaire des données 
 Nous n'en avons pas pour cette fonctionnalité. 
@@ -23,7 +23,7 @@ Utilisateur de l'application.
 - Les données de l'utilisateur sont supprimées de l'application.
 #### Cas nominal : 
 1. L'acteur principal clique sur la fonctionnalité **Supprimer les données**.
-2. L'acteur principal choisi la date sur l'option **Supprimer les données jusqu’à**.
+2. L'acteur principal choisi la date sur l'option **Supprimer les données jusqu'à**.
 3. L'acteur principal clique sur le bouton **Supprimer**.
 4. L'application affiche un message de confirmation de suppression des données.
 5. L'acteur principal confirme qu'il souhaite supprimer ses données.
@@ -50,7 +50,6 @@ Aucun.
 ![purge_2](https://drive.google.com/uc?export=view&id=1pJ0LrogrY68PLS9Q7oSqnkDfQpIVEqlp)
 ![purge_3](https://drive.google.com/uc?export=view&id=1Oz8YA2zJ6OVczlqkV0fgP2Cqwpjgl6r4)
 ![purge_3_1](https://drive.google.com/uc?export=view&id=1fJ-8PJUwp7UX-w3qd5fTIvbmAEZSdGDC)
-
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation (cas nominal et extensions) de suppression des données.
