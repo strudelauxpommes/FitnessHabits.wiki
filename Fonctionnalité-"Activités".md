@@ -20,130 +20,148 @@ Voir la section [Activités](https://github.com/strudelauxpommes/FitnessHabits/w
 
 ### Cas d'utilisation 1 : Ajouter une activité à l'effort quotidien
 
-#### Périmètre : 
+#### Périmètre :
+
 * Section Activités
 
-#### Niveau : 
+#### Niveau :
 
 #### Acteurs principaux :
+
 * Utilisateur
 
 #### Parties prenantes et intérêts :
-* L'utilisateur souhaite ajouter une Activité
+
+* L'utilisateur souhaite ajouter une activité
 
 #### Préconditions :
+
 * L'application est lancée 
 
-#### Garanties en cas de succès : 
-* Les données d'activités sont rentrées dans l'application et le total de l'effort d'entrainement de la journée est modifié
+#### Garanties en cas de succès :
+
+* Les données d'activités sont rentrées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont modifiés
 
 #### Cas nominal : 
+
 1. L'utilisateur clique sur la section Activités
 2. L'utilisateur clique sur le '+'
 3. L'utilisateur choisi l'activité qu'il souhaite ajouter
 4. L'utilisateur sélectionne la durée de l'activité
-5. L'utilisateur sélectionne l'intensité de l'activité 
-6. L'utilisateur ajoute un commentaire 
-7. L'utilisateur valide  
+5. L'utilisateur sélectionne l'intensité de l'activité
+6. L'utilisateur ajoute un commentaire
+7. L'utilisateur valide
 
 ### Cas d'utilisation 2 : Modifier une activité
 
-#### Périmètre : 
+#### Périmètre :
+
 * Section Activités
 
-#### Niveau : 
+#### Niveau :
 
 #### Acteurs principaux :
+
 * Utilisateur
 
 #### Parties prenantes et intérêts :
-* L'utilisateur souhaite modifier une Activité
+
+* L'utilisateur souhaite modifier une activité
 
 #### Préconditions :
+
 * L'application est lancée 
 
-#### Garanties en cas de succès : 
-* Les données d'activités sont modifiées dans l'application et le total de l'effort d'entrainement de la journée est modifié
+#### Garanties en cas de succès :
 
-#### Cas nominal : 
+* Les données de l'activité sont modifiées dans l'application et le total de la durée ainsi que le total de l'effort d'entrainement de la journée sont modifiés
+
+#### Cas nominal :
+
 1. L'utilisateur clique sur la section Activités
 2. L'utilisateur effectue un appui long sur une activié
 3. L'utilisateur modifie la durée de l'activité
 5. L'utilisateur modifie l'intensité de l'activité 
 6. L'utilisateur modifie le commentaire 
-7. L'utilisateur valide  
+7. L'utilisateur valide
 
 ### Cas d'utilisation 3 : Ajouter une nouvelle activité 
 
-#### Périmètre : 
+#### Périmètre :
+
 * Section Activités
 
-#### Niveau : 
+#### Niveau :
 
 #### Acteurs principaux :
+
 * Utilisateur
 
 #### Parties prenantes et intérêts :
-* L'utilisateur souhaite ajouter une nouvelle Activité à la liste d'activité de l'application
+
+* L'utilisateur souhaite ajouter une nouvelle activité à la liste d'activités de l'application
 
 #### Préconditions :
+
 * L'application est lancée 
 
-#### Garanties en cas de succès : 
-* Les données d'activités sont modifiées dans l'application et le total de l'effort d'entrainement de la journée est modifié
+#### Garanties en cas de succès :
 
-#### Cas nominal : 
+* Les données de l'activité sont ajoutées dans l'application et le total de l'effort d'entrainement de la journée est modifié
+
+#### Cas nominal :
+
 1. L'utilisateur clique sur la section Activités
 2. L'utilisateur clique sur '+'
 3. L'utilisateur entre le nom de l'activité
 3. L'utilisateur modifie la durée de l'activité 
 5. L'utilisateur modifie l'intensité de l'activité 
 6. L'utilisateur modifie le commentaire 
-7. L'utilisateur valide  
+7. L'utilisateur valide
 
 ### Cas d'utilisation 4 : Ajouter une activité en favori
 
-#### Périmètre : 
+#### Périmètre :
+
 * Section Activités
 
-#### Niveau : 
+#### Niveau :
 
 #### Acteurs principaux :
+
 * Utilisateur
 
 #### Parties prenantes et intérêts :
+
 * L'utilisateur souhaite faire d'une activité l'une des favorites
+
 #### Préconditions :
+
 * L'application est lancée 
 
-#### Garanties en cas de succès : 
+#### Garanties en cas de succès :
+
 * Une activité est identifiée comme favori dans l'application
 
-#### Cas nominal : 
+#### Cas nominal :
 1. L'utilisateur clique sur la section Activités
 2. L'utilisateur effectue un appuie long sur une activité
 3. L'utilisateur clique sur l'étoile
-4. L'utilisateur valide  
+4. L'utilisateur valide
 
 ## Maquettes
 
 ![Maquette](https://i.imgur.com/rWTmREw.png "Maquette sommaire")
 ![Maquette](https://i.imgur.com/Chwq4c5.png "Maquette détaillé")
 
-
 ## Liste des cas de tests
+
 *  Tester le cas nominal du Cas d'utilisation 1 
-
-    Verifier que les données rentrées par l'utilisateur sont recueillies par l'application
+    - Vérifier que les données entrées par l'utilisateur sont recueillies par l'application
 *  Tester le cas nominal du Cas d'utilisation 2
-
-   Verifier que les nouvelles données correspondent à celles entrées par l'utilisateur
+    - Vérifier que les nouvelles données correspondent à celles entrées par l'utilisateur
 *  Tester le cas nominal du Cas d'utilisation 3
-
-   Verifier que les l'activité ajoutée se retrouve dans la nouvelle liste d'activité 
+    - Vérifier que l'activité ajoutée se retrouve dans la nouvelle liste d'activités
 *  Tester le cas nominal du Cas d'utilisation 4
-
-   Verifier que l'activité est identifiée comme favori
-
-   S'assurer qu'on ne dépasse pas le nombre maximal d'activités favorites autorisée
-
+    - Vérifier que l'activité est identifiée comme favori
+    - S'assurer qu'on ne dépasse pas le nombre maximal d'activités favorites autorisées
