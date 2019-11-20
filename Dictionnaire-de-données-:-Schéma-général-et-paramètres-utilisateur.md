@@ -155,7 +155,14 @@ Voir la page [[Interface Dal]] pour plus d'exemples d'utilisation
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
 * Liste de format texte (String)
 * Le **déjeuner**, la **collation AM**, le **dîner**, la **collation PM**, le **souper** et la **collation du soir** sont inclus dans la liste par défaut
-* L’usager peut ajouter et supprimer des repas
-* L’usager peut rajouter des repas personnalisés à la liste
+* L’usager peut ajouter, modifier et supprimer des catégories de repas
 * À enregistrer dans la base de données (Requis)
 * **Clé** : ```preferences/listeRepas```
+
+### Liste des humeurs
+* À aller chercher dans la base de données de l'application **OU** entrée par l'utilisateur
+* Liste de format texte (String)
+* Les humeurs **Super**, **De bonne humeur**, **Neutre**, **Grognon**, **Fatigué** et **Dépressif** sont inclus dans la liste par défaut
+* L'usager peut ajouter, modifier ou supprimer des humeurs
+* À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/listeHumeurs```
