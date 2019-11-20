@@ -6,7 +6,7 @@
 
 ## Durée de l'activité
 * Un nombre entier (Integer).
-* Une valeur plus grande ou égal à 1 (en minutes).
+* Une valeur plus grande ou égale à 1 (en minutes).
 
 ## Intensité de l'activité.
 * Un nombre entier (Integer).
