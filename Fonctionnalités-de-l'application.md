@@ -18,6 +18,8 @@
 
 [[Fonctionnalité "Activités"]]
 
+[[Fonctionnalité "Alcool"]]
+
 (Suivre le même gabarit svp !)
 
 [[Fonctionnalité "X"]]
