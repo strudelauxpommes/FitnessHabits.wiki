@@ -50,6 +50,7 @@ Aucun.
 ![purge_2](https://imgur.com/GjZUxA8)
 ![purge_3](https://imgur.com/HVdwLOG)
 ![purge_3_1](https://imgur.com/2xiDPye)
+<blockquote class="imgur-embed-pub" lang="en" data-id="2xiDPye"><a href="https://imgur.com/2xiDPye">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 ## Liste des cas de tests
 - Tester le cas d'utilisation (cas nominal et extensions) de suppression des données.
