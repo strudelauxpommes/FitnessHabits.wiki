@@ -4,6 +4,8 @@
 
 ## Dictionnaire des données 
 
+[[Dictionnaire de données : Alcool]]
+
 ## Cas d'utilisations
 
 ## Maquettes
