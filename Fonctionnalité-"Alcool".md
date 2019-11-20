@@ -1,6 +1,7 @@
-## Outils et librairies retenues
-
 ## Exigences et besoins
+Les exigences et besoins sont disponibles sur les **issues** suivants:
+- [1- Alcool Sommaire](https://github.com/strudelauxpommes/FitnessHabits/issues/10#issue-271646614)
+- [2- Alcool détaillé](https://github.com/strudelauxpommes/FitnessHabits/issues/11#issue-272340082)
 
 ## Dictionnaire des données 
 
