@@ -16,6 +16,8 @@
 
 [[Fonctionnalité "Nourriture"]]
 
+[[Fonctionnalité "Activités"]]
+
 (Suivre le même gabarit svp !)
 
 [[Fonctionnalité "X"]]
