@@ -1,9 +1,3 @@
----
-**Important**
-
-L'interface et son implémentation sont en cours d'évolution, cependant ceci vous permettra d'avoir une première idée de cette interface.
-
----
 
 ## Documentation
 voir la documentation de la classe [`Dal.ts`](https://github.com/strudelauxpommes/FitnessHabits/blob/master/ionic/src/dal/Dal.ts)
