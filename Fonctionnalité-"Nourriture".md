@@ -88,7 +88,6 @@ Voir la section [Dictionnaire des données](https://github.com/strudelauxpommes/
 ![sommaire](https://i.imgur.com/NfQMd2j.png)   
 ![nourriture](https://i.imgur.com/xB0Ikqf.png)
 ![nourriture-detaille](https://i.imgur.com/tY5qXeF.png)
-![nourriture-detaille](https://i.imgur.com/tTZ3ulj.png)
 
 
 ## Liste des cas de tests
