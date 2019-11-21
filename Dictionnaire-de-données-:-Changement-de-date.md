@@ -3,7 +3,7 @@
 
 ## DATE ACTIVE
 
-* Format json array : 3 entiers (number)
-* A aller chercher dans l'horloge du téléphone ou entrée par le calendrier
-* A enregistrer dans la base de donnée
-* **Clé** : ```parametres/dateActive```
+* Format json array : 3 entiers (type number) représentant respectivement le jour, le mois et l'année.  
+ex : [23, 11, 2019]  
+* Sera récupérée dans l'horloge du téléphone ou entrée par l'utilisateur (_date picker_), puis sera enregistrée dans la base de donnée.
+* **Clé** : `settings/activeDate`
