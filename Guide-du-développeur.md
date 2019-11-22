@@ -151,7 +151,7 @@ Liens pour visualiser nos pages:
 | ------------- | ------------- |
 | /home | page principale de l'application |
 
-## Librairies & Dépendances
+### Librairies & Dépendances
 [i18n-react](https://www.npmjs.com/package/i18n-react) : Plugin de npm permetant l'internationalisation des données
 
 ## Références
