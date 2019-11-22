@@ -155,6 +155,22 @@ Liens pour visualiser nos pages:
 [i18n-react](https://www.npmjs.com/package/i18n-react) : Plugin de npm permetant l'internationalisation des données
 
 ## Références
+- [Java JDK]
+- [Ionic]
+- [Android Studio]
+- [Capacitor]
+- [configurations de Capacitor]
+- [nouvel appareil virtuel]
+- [watcher limit]
+- [Don’t Use `sudo` with `npm`]
+- [Moment]
+- [Jest]
+- [collection.js]
+- [npm install]
+- [Ajv]
+- [JSON schema Homepage]
+- [JSON online book]
+- [JSON schema online tool]
 
 [Java JDK]: https://www.oracle.com/technetwork/java/javase/downloads/index.html
 [Ionic]: https://ionicframework.com/docs/installation/cli/
