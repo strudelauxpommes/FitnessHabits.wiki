@@ -2,14 +2,16 @@
 * **Clé:** `beverage/listBeverage`
 * **Valeur:** [beverage Objects]
 ```
-[ 
-  {
-     "name": "Café",
-     "volume": 125,
-     "quantity": 3,
-     "comment": "",
-     "favorite": true
-  }
+[  
+  "date": [23, 11, 2019],
+  "beverageList": [
+    {
+      "name": "Café",
+      "volume": 125,
+      "quantity": 3,
+      "comment": "",
+      "favorite": true
+    }
 ]
 ```
 
