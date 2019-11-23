@@ -12,6 +12,10 @@ Nous listons ici les sous-pages Wiki concernant le dictionnaire de données :
 
 [[Dictionnaire de données : Activités]]
 
+[[Dictionnaire de données : Poids]]
+
+[[Dictionnaire de données : Glycémie]]
+
 [[Dictionnaire de données : Alcool]]
 
 [[Dictionnaire de données : Page d'accueil/Page principale]]
