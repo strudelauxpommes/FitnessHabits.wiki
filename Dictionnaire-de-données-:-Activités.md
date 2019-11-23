@@ -28,10 +28,6 @@
     "durée": 30,
     "intensité": 5,
     "commentaires": "Ralentissement en fin de parcours",
-    "date": {
-         "année": 2019,
-         "mois": 8,
-         "jour": 16
-      }
+    "date": "2018-06-17"
 }
 ```
