@@ -126,13 +126,21 @@ Voir la page [[Interface Dal]] pour plus d'exemples d'utilisation
 * À enregistrer dans la base de données (Requis)
 * **Clé** : ```preferences/uniteAlcool```
 
-### Nombre de consommation d'alcool de l'incrémentation
+### Incrément de l'alcool
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
 * 1.0 par défaut
 * Format décimal (double)
 * Choix possibles: **1.0** ou **0.5**
 * À enregistrer dans la base de données (Requis)
 * **Clé** : ```preferences/quantiteIncrementAlcool```
+
+### Incrément des breuvages
+* À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
+* 1.0 par défaut
+* Format décimal (double)
+* Choix possibles: **1.0** ou **0.5**
+* À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/quantiteIncrementBreuvages``
 
 ### Format de date
 * À aller chercher dans la base de données de l’application **OU** entré par l’utilisateur
@@ -142,6 +150,13 @@ Voir la page [[Interface Dal]] pour plus d'exemples d'utilisation
 * Choix possibles: **AAAA-MM-JJ**, **JJ-MM-AAAA** ou **MM-JJ-AAAA**
 * À enregistrer dans la base de données (Requis)
 * **Clé** : ```preferences/formatDate```
+
+### Format de l'heure
+* À aller chercher dans la base de données de l’application **OU** entré par l’utilisateur
+* Format texte (String)
+* Choix possibles: **12h** ou **24h**
+* À enregistrer dans la base de données (Requis)
+* **Clé** : ```preferences/formatHeure```
 
 ### Langue
 * À aller chercher dans la base de données de l’application **OU** entrée par l’utilisateur
