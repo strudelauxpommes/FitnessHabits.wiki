@@ -1,4 +1,16 @@
-# Breuvage
+# BREUVAGE
+* **Clé:** `beverage/listBeverage`
+* **Valeur:** [beverage Objects]
+```
+[ {
+     "name": "Café",
+     "volume": 125,
+     "quantity": 3,
+     "comment": "",
+     "favorite": true
+  }
+]
+```
 
 ## Nom du breuvage
 * Une chaîne de caractère (String)
@@ -6,7 +18,6 @@
 
 ## Quantité du breuvage
 * Un réel double
-
 
 ## Volume du breuvage
 * Un réel double
