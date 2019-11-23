@@ -21,7 +21,7 @@
 * Se référer au dictionnaire de donnée du module [Changement de date](https://github.com/strudelauxpommes/FitnessHabits/wiki/Dictionnaire-de-donn%C3%A9es-%3A-Changement-de-date).
 
 ## Exemple de l'objet "Activités" en JSON
-
+* **Clé** : ```activites```
 ```
 {
     "nom": "Jogging",
